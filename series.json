@@ -1,0 +1,5314 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-11-04T06:18:59.056Z",
+ "source": {
+  "manifest_sha256": "41a4607e4562ef71a69af366784d59793af42431db1b58d13adcbc2ce772927a",
+  "manifest_rows": 5432425
+ },
+ "years": [
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "statuses": {
+  "2000": "partial_historical_coverage",
+  "2001": "reenacted_no_new_gaa",
+  "2002": "partial_historical_coverage",
+  "2003": "partial_historical_coverage",
+  "2004": "reenacted_no_new_gaa",
+  "2005": "partial_historical_coverage",
+  "2006": "reenacted_no_new_gaa",
+  "2007": "partial_historical_coverage",
+  "2008": "partial_historical_coverage",
+  "2009": "published_source_baseline",
+  "2010": "published_source_baseline",
+  "2011": "published_source_baseline",
+  "2012": "published_source_baseline",
+  "2013": "published_source_baseline",
+  "2014": "published_source_baseline",
+  "2015": "published_source_baseline",
+  "2016": "published_source_baseline",
+  "2017": "published_source_baseline",
+  "2018": "published_source_baseline",
+  "2019": "published_editions_differ",
+  "2020": "published_source_baseline",
+  "2021": "published_source_baseline",
+  "2022": "published_source_baseline",
+  "2023": "published_source_baseline",
+  "2024": "published_source_baseline",
+  "2025": "published_source_baseline",
+  "2026": "published_source_baseline"
+ },
+ "national": [
+  {
+   "year": 2000,
+   "status": "partial_historical_coverage",
+   "reenacts": null,
+   "new_php": 503717428000,
+   "automatic_php": null,
+   "unprogrammed_php": 48681831000,
+   "total_php": null,
+   "scope": "current_new_appropriations",
+   "note": "No automatic appropriations recorded for this year, so new appropriations stand alone. Partial coverage: not comparable with later years."
+  },
+  {
+   "year": 2001,
+   "status": "reenacted_no_new_gaa",
+   "reenacts": 2000,
+   "new_php": null,
+   "automatic_php": null,
+   "unprogrammed_php": null,
+   "total_php": null,
+   "scope": null,
+   "note": "Reenacted FY2000 budget: no new GAA was enacted."
+  },
+  {
+   "year": 2002,
+   "status": "partial_historical_coverage",
+   "reenacts": null,
+   "new_php": 554008751000,
+   "automatic_php": 204267000000,
+   "unprogrammed_php": null,
+   "total_php": 758275751000,
+   "scope": "current_new_appropriations",
+   "note": "Partial coverage: not comparable with later years."
+  },
+  {
+   "year": 2003,
+   "status": "partial_historical_coverage",
+   "reenacts": null,
+   "new_php": 519141395000,
+   "automatic_php": null,
+   "unprogrammed_php": 54275880000,
+   "total_php": null,
+   "scope": "current_new_appropriations_first_preference",
+   "note": "First-preference schedule; the second preference is recorded separately. No automatic appropriations recorded for this year, so new appropriations stand alone. Partial coverage: not comparable with later years."
+  },
+  {
+   "year": 2004,
+   "status": "reenacted_no_new_gaa",
+   "reenacts": 2003,
+   "new_php": null,
+   "automatic_php": null,
+   "unprogrammed_php": null,
+   "total_php": null,
+   "scope": null,
+   "note": "Reenacted FY2003 budget: no new GAA was enacted."
+  },
+  {
+   "year": 2005,
+   "status": "partial_historical_coverage",
+   "reenacts": null,
+   "new_php": 563593028000,
+   "automatic_php": null,
+   "unprogrammed_php": 34854520000,
+   "total_php": null,
+   "scope": "current_new_appropriations",
+   "note": "No automatic appropriations recorded for this year, so new appropriations stand alone. Partial coverage: not comparable with later years."
+  },
+  {
+   "year": 2006,
+   "status": "reenacted_no_new_gaa",
+   "reenacts": 2005,
+   "new_php": null,
+   "automatic_php": null,
+   "unprogrammed_php": null,
+   "total_php": null,
+   "scope": null,
+   "note": "Reenacted FY2005 budget: no new GAA was enacted."
+  },
+  {
+   "year": 2007,
+   "status": "partial_historical_coverage",
+   "reenacts": null,
+   "new_php": 573912418000,
+   "automatic_php": 502122599000,
+   "unprogrammed_php": 61129460000,
+   "total_php": 1076035017000,
+   "scope": "published_new_appropriations",
+   "note": "Published department totals only. Partial coverage: not comparable with later years."
+  },
+  {
+   "year": 2008,
+   "status": "partial_historical_coverage",
+   "reenacts": null,
+   "new_php": 951687766000,
+   "automatic_php": 210730203000,
+   "unprogrammed_php": 114492091000,
+   "total_php": 1162417969000,
+   "scope": "published_new_appropriations",
+   "note": "Published department totals only. Partial coverage: not comparable with later years."
+  },
+  {
+   "year": 2009,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 1094348559000,
+   "automatic_php": 320351441000,
+   "unprogrammed_php": 75970194000,
+   "total_php": 1414700000000,
+   "scope": "current_new_appropriations",
+   "note": null
+  },
+  {
+   "year": 2010,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 1185492454000,
+   "automatic_php": 355107546000,
+   "unprogrammed_php": 118913946000,
+   "total_php": 1540600000000,
+   "scope": "current_new_appropriations",
+   "note": null
+  },
+  {
+   "year": 2011,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 933479272000,
+   "automatic_php": 711520728000,
+   "unprogrammed_php": 66908492000,
+   "total_php": 1645000000000,
+   "scope": "current_new_appropriations",
+   "note": null
+  },
+  {
+   "year": 2012,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 1092371425000,
+   "automatic_php": 723628575000,
+   "unprogrammed_php": 152821845000,
+   "total_php": 1816000000000,
+   "scope": "current_new_appropriations",
+   "note": null
+  },
+  {
+   "year": 2013,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 1250680785000,
+   "automatic_php": 755219215000,
+   "unprogrammed_php": 117548371000,
+   "total_php": 2005900000000,
+   "scope": "current_new_appropriations",
+   "note": null
+  },
+  {
+   "year": 2014,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 1468599325000,
+   "automatic_php": 796029175000,
+   "unprogrammed_php": 139903759000,
+   "total_php": 2264628500000,
+   "scope": "published_new_appropriations",
+   "note": "Published department totals only."
+  },
+  {
+   "year": 2015,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 1739768572000,
+   "automatic_php": 866231428000,
+   "unprogrammed_php": 123056081000,
+   "total_php": 2606000000000,
+   "scope": "current_new_appropriations",
+   "note": null
+  },
+  {
+   "year": 2016,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 2071104596000,
+   "automatic_php": 930695404000,
+   "unprogrammed_php": 67500000000,
+   "total_php": 3001800000000,
+   "scope": "current_new_appropriations",
+   "note": null
+  },
+  {
+   "year": 2017,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 2431986952000,
+   "automatic_php": 918013048000,
+   "unprogrammed_php": 67500000000,
+   "total_php": 3350000000000,
+   "scope": "current_new_appropriations",
+   "note": null
+  },
+  {
+   "year": 2018,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 2786187550000,
+   "automatic_php": 980812450000,
+   "unprogrammed_php": 75340000000,
+   "total_php": 3767000000000,
+   "scope": "current_new_appropriations",
+   "note": null
+  },
+  {
+   "year": 2019,
+   "status": "published_editions_differ",
+   "reenacts": null,
+   "new_php": 2590111513000,
+   "automatic_php": 1071536796000,
+   "unprogrammed_php": 197135780000,
+   "total_php": 3661648309000,
+   "scope": "current_new_appropriations",
+   "note": "Published editions differ; the selected technical edition is used."
+  },
+  {
+   "year": 2020,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 2911969463000,
+   "automatic_php": 1188019322000,
+   "unprogrammed_php": null,
+   "total_php": 4099988785000,
+   "scope": "existing_gaa_extract_scope",
+   "note": null
+  },
+  {
+   "year": 2021,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 3164093418000,
+   "automatic_php": 1341906582000,
+   "unprogrammed_php": null,
+   "total_php": 4506000000000,
+   "scope": "existing_gaa_extract_scope",
+   "note": null
+  },
+  {
+   "year": 2022,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 3441810115000,
+   "automatic_php": 1581789885000,
+   "unprogrammed_php": null,
+   "total_php": 5023600000000,
+   "scope": "existing_gaa_extract_scope",
+   "note": null
+  },
+  {
+   "year": 2023,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 3757455571000,
+   "automatic_php": 1510544429000,
+   "unprogrammed_php": null,
+   "total_php": 5268000000000,
+   "scope": "existing_gaa_extract_scope",
+   "note": null
+  },
+  {
+   "year": 2024,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 4112040576000,
+   "automatic_php": 1655559424000,
+   "unprogrammed_php": null,
+   "total_php": 5767600000000,
+   "scope": "existing_gaa_extract_scope",
+   "note": null
+  },
+  {
+   "year": 2025,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 4317066953000,
+   "automatic_php": 2009257347000,
+   "unprogrammed_php": null,
+   "total_php": 6326324300000,
+   "scope": "existing_gaa_extract_scope",
+   "note": null
+  },
+  {
+   "year": 2026,
+   "status": "published_source_baseline",
+   "reenacts": null,
+   "new_php": 4515469930000,
+   "automatic_php": 2277692070000,
+   "unprogrammed_php": null,
+   "total_php": 6793162000000,
+   "scope": "existing_gaa_extract_scope",
+   "note": null
+  }
+ ],
+ "departments": {
+  "10": {
+   "id": "10",
+   "description": "Department of Environment and Natural Resources (DENR)",
+   "years": {
+    "2000": 5370574000,
+    "2001": null,
+    "2002": 6530852000,
+    "2003": 4972931000,
+    "2004": null,
+    "2005": 5511256000,
+    "2006": null,
+    "2007": 7110820000,
+    "2008": 8117844000,
+    "2009": 12851364000,
+    "2010": 12190629000,
+    "2011": 12276450000,
+    "2012": 16990868000,
+    "2013": 23135850000,
+    "2014": 23345621000,
+    "2015": 21017958000,
+    "2016": 21843120000,
+    "2017": 26645954000,
+    "2018": 24910729000,
+    "2019": 21959372000,
+    "2020": 26442523000,
+    "2021": 24584025000,
+    "2022": 26466629000,
+    "2023": 24333679000,
+    "2024": 26394421000,
+    "2025": 27292231000,
+    "2026": 28268276000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF ENVIRONMENT AND NATURAL RESOURCES"
+    ],
+    "2002": [
+     "DEPARTMENT OF ENVIRONMENT AND NATURAL RESOURCES"
+    ],
+    "2003": [
+     "DEPARTMENT OF ENVIRONMENT AND NATURAL RESOURCES"
+    ],
+    "2005": [
+     "DEPARTMENT OF ENVIRONMENT AND NATURAL RESOURCES"
+    ],
+    "2007": [
+     "DEPARTMENT OF ENVIRONMENT AND NATURAL RESOURCES"
+    ],
+    "2008": [
+     "DEPARTMENT OF ENVIRONMENT AND NATURAL RESOURCES"
+    ],
+    "2009": [
+     "Department of Environment and Natural Resources"
+    ],
+    "2010": [
+     "Department of Environment and Natural Resources"
+    ],
+    "2011": [
+     "Department of Environment and Natural Resources"
+    ],
+    "2012": [
+     "Department of Environment and Natural Resources"
+    ],
+    "2013": [
+     "Department of Environment and Natural Resources"
+    ],
+    "2014": [
+     "DEPARTMENT OF ENVIRONMENT AND NATURAL RESOURCES"
+    ],
+    "2015": [
+     "Department of Environment and Natural Resources (DENR)"
+    ],
+    "2016": [
+     "Department of Environment and Natural Resources (DENR)"
+    ],
+    "2017": [
+     "Department of Environment and Natural Resources (DENR)"
+    ],
+    "2018": [
+     "Department of Environment and Natural Resources (DENR)"
+    ],
+    "2019": [
+     "DEPARTMENT OF ENVIRONMENT AND NATURAL RESOURCES"
+    ],
+    "2020": [
+     "Department of Environment and Natural Resources (DENR)"
+    ],
+    "2021": [
+     "Department of Environment and Natural Resources (DENR)"
+    ],
+    "2022": [
+     "Department of Environment and Natural Resources (DENR)"
+    ],
+    "2023": [
+     "Department of Environment and Natural Resources (DENR)"
+    ],
+    "2024": [
+     "Department of Environment and Natural Resources (DENR)"
+    ],
+    "2025": [
+     "Department of Environment and Natural Resources (DENR)"
+    ],
+    "2026": [
+     "Department of Environment and Natural Resources (DENR)"
+    ]
+   }
+  },
+  "11": {
+   "id": "11",
+   "description": "Department of Finance (DOF)",
+   "years": {
+    "2000": 4181299000,
+    "2001": null,
+    "2002": 5312089000,
+    "2003": 5275148000,
+    "2004": null,
+    "2005": 5630317000,
+    "2006": null,
+    "2007": 6482453000,
+    "2008": 6979478000,
+    "2009": 12587049000,
+    "2010": 9471450000,
+    "2011": 10601965000,
+    "2012": 12039574000,
+    "2013": 11753939000,
+    "2014": 11524941000,
+    "2015": 13863384000,
+    "2016": 18742524000,
+    "2017": 21500732000,
+    "2018": 19317544000,
+    "2019": 18887761000,
+    "2020": 19974461000,
+    "2021": 17475911000,
+    "2022": 21930975000,
+    "2023": 24770075000,
+    "2024": 26844446000,
+    "2025": 32490098000,
+    "2026": 33192864000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF FINANCE"
+    ],
+    "2002": [
+     "DEPARTMENT OF FINANCE"
+    ],
+    "2003": [
+     "DEPARTMENT OF FINANCE"
+    ],
+    "2005": [
+     "DEPARTMENT OF FINANCE"
+    ],
+    "2007": [
+     "DEPARTMENT OF FINANCE"
+    ],
+    "2008": [
+     "DEPARTMENT OF FINANCE"
+    ],
+    "2009": [
+     "Department of Finance"
+    ],
+    "2010": [
+     "Department of Finance"
+    ],
+    "2011": [
+     "Department of Finance"
+    ],
+    "2012": [
+     "Department of Finance"
+    ],
+    "2013": [
+     "Department of Finance"
+    ],
+    "2014": [
+     "DEPARTMENT OF FINANCE"
+    ],
+    "2015": [
+     "Department of Finance (DOF)"
+    ],
+    "2016": [
+     "Department of Finance (DOF)"
+    ],
+    "2017": [
+     "Department of Finance (DOF)"
+    ],
+    "2018": [
+     "Department of Finance (DOF)"
+    ],
+    "2019": [
+     "DEPARTMENT OF FINANCE"
+    ],
+    "2020": [
+     "Department of Finance (DOF)"
+    ],
+    "2021": [
+     "Department of Finance (DOF)"
+    ],
+    "2022": [
+     "Department of Finance (DOF)"
+    ],
+    "2023": [
+     "Department of Finance (DOF)"
+    ],
+    "2024": [
+     "Department of Finance (DOF)"
+    ],
+    "2025": [
+     "Department of Finance (DOF)"
+    ],
+    "2026": [
+     "Department of Finance (DOF)"
+    ]
+   }
+  },
+  "12": {
+   "id": "12",
+   "description": "Department of Foreign Affairs (DFA)",
+   "years": {
+    "2000": 4016617000,
+    "2001": null,
+    "2002": 4471952000,
+    "2003": 4170838000,
+    "2004": null,
+    "2005": 5018174000,
+    "2006": null,
+    "2007": 7427572000,
+    "2008": 10186536000,
+    "2009": 12598535000,
+    "2010": 12746092000,
+    "2011": 11035684000,
+    "2012": 10912081000,
+    "2013": 11613793000,
+    "2014": 12130738000,
+    "2015": 12954894000,
+    "2016": 20675618000,
+    "2017": 16593050000,
+    "2018": 20319813000,
+    "2019": 20482099000,
+    "2020": 24366186000,
+    "2021": 22618559000,
+    "2022": 21922562000,
+    "2023": 20855337000,
+    "2024": 24828418000,
+    "2025": 27852799000,
+    "2026": 28907031000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF FOREIGN AFFAIRS"
+    ],
+    "2002": [
+     "DEPARTMENT OF FOREIGN AFFAIRS"
+    ],
+    "2003": [
+     "DEPARTMENT OF FOREIGN AFFAIRS"
+    ],
+    "2005": [
+     "DEPARTMENT OF FOREIGN AFFAIRS"
+    ],
+    "2007": [
+     "DEPARTMENT OF FOREIGN AFFAIRS"
+    ],
+    "2008": [
+     "DEPARTMENT OF FOREIGN AFFAIRS"
+    ],
+    "2009": [
+     "Department of Foreign Affairs"
+    ],
+    "2010": [
+     "Department of Foreign Affairs"
+    ],
+    "2011": [
+     "Department of Foreign Affairs"
+    ],
+    "2012": [
+     "Department of Foreign Affairs"
+    ],
+    "2013": [
+     "Department of Foreign Affairs"
+    ],
+    "2014": [
+     "DEPARTMENT OF FOREIGN AFFAIRS"
+    ],
+    "2015": [
+     "Department of Foreign Affairs (DFA)"
+    ],
+    "2016": [
+     "Department of Foreign Affairs (DFA)"
+    ],
+    "2017": [
+     "Department of Foreign Affairs (DFA)"
+    ],
+    "2018": [
+     "Department of Foreign Affairs (DFA)"
+    ],
+    "2019": [
+     "DEPARTMENT OF FOREIGN AFFAIRS"
+    ],
+    "2020": [
+     "Department of Foreign Affairs (DFA)"
+    ],
+    "2021": [
+     "Department of Foreign Affairs (DFA)"
+    ],
+    "2022": [
+     "Department of Foreign Affairs (DFA)"
+    ],
+    "2023": [
+     "Department of Foreign Affairs (DFA)"
+    ],
+    "2024": [
+     "Department of Foreign Affairs (DFA)"
+    ],
+    "2025": [
+     "Department of Foreign Affairs (DFA)"
+    ],
+    "2026": [
+     "Department of Foreign Affairs (DFA)"
+    ]
+   }
+  },
+  "13": {
+   "id": "13",
+   "description": "Department of Health (DOH)",
+   "years": {
+    "2000": 10826641000,
+    "2001": null,
+    "2002": 11503531000,
+    "2003": 9281290000,
+    "2004": null,
+    "2005": 9826727000,
+    "2006": null,
+    "2007": 11562704000,
+    "2008": 19769690000,
+    "2009": 27876246000,
+    "2010": 28686083000,
+    "2011": 32627444000,
+    "2012": 42769378000,
+    "2013": 51074586000,
+    "2014": 84356933000,
+    "2015": 87596927000,
+    "2016": 123510788000,
+    "2017": 96336792000,
+    "2018": 107299569000,
+    "2019": 98565797000,
+    "2020": 104493263000,
+    "2021": 138887917000,
+    "2022": 188361592000,
+    "2023": 214456345000,
+    "2024": 246746830000,
+    "2025": 253360769000,
+    "2026": 304586458000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF HEALTH"
+    ],
+    "2002": [
+     "DEPARTMENT OF HEALTH"
+    ],
+    "2003": [
+     "DEPARTMENT OF HEALTH"
+    ],
+    "2005": [
+     "DEPARTMENT OF HEALTH"
+    ],
+    "2007": [
+     "DEPARTMENT OF HEALTH"
+    ],
+    "2008": [
+     "DEPARTMENT OF HEALTH"
+    ],
+    "2009": [
+     "Department of Health"
+    ],
+    "2010": [
+     "Department of Health"
+    ],
+    "2011": [
+     "Department of Health"
+    ],
+    "2012": [
+     "Department of Health"
+    ],
+    "2013": [
+     "Department of Health"
+    ],
+    "2014": [
+     "DEPARTMENT OF HEALTH"
+    ],
+    "2015": [
+     "Department of Health (DOH)"
+    ],
+    "2016": [
+     "Department of Health (DOH)"
+    ],
+    "2017": [
+     "Department of Health (DOH)"
+    ],
+    "2018": [
+     "Department of Health (DOH)"
+    ],
+    "2019": [
+     "DEPARTMENT OF HEALTH"
+    ],
+    "2020": [
+     "Department of Health (DOH)"
+    ],
+    "2021": [
+     "Department of Health (DOH)"
+    ],
+    "2022": [
+     "Department of Health (DOH)"
+    ],
+    "2023": [
+     "Department of Health (DOH)"
+    ],
+    "2024": [
+     "Department of Health (DOH)"
+    ],
+    "2025": [
+     "Department of Health (DOH)"
+    ],
+    "2026": [
+     "Department of Health (DOH)"
+    ]
+   }
+  },
+  "14": {
+   "id": "14",
+   "description": "Department of the Interior and Local Government (DILG)",
+   "years": {
+    "2000": 35542749000,
+    "2001": null,
+    "2002": 45274485000,
+    "2003": 42005118000,
+    "2004": null,
+    "2005": 43681173000,
+    "2006": null,
+    "2007": 51389362000,
+    "2008": 53241927000,
+    "2009": 62937459000,
+    "2010": 65601956000,
+    "2011": 86913516000,
+    "2012": 92879820000,
+    "2013": 91164442000,
+    "2014": 100295430000,
+    "2015": 104566889000,
+    "2016": 124229290000,
+    "2017": 148037078000,
+    "2018": 170763865000,
+    "2019": 228714956000,
+    "2020": 241572570000,
+    "2021": 249306994000,
+    "2022": 251274945000,
+    "2023": 255269148000,
+    "2024": 265510783000,
+    "2025": 281964450000,
+    "2026": 310472131000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF THE INTERIOR AND LOCAL GOVERNMENT"
+    ],
+    "2002": [
+     "DEPARTMENT OF THE INTERIOR AND LOCAL GOVERNMENT"
+    ],
+    "2003": [
+     "DEPARTMENT OF THE INTERIOR AND LOCAL GOVERNMENT"
+    ],
+    "2005": [
+     "DEPARTMENT OF THE INTERIOR AND LOCAL GOVERNMENT"
+    ],
+    "2007": [
+     "DEPARTMENT OF THE INTERIOR AND LOCAL GOVERNMENT"
+    ],
+    "2008": [
+     "DEPARTMENT OF THE INTERIOR AND LOCAL GOVERNMENT"
+    ],
+    "2009": [
+     "Department of the Interior and Local Government"
+    ],
+    "2010": [
+     "Department of the Interior and Local Government"
+    ],
+    "2011": [
+     "Department of the Interior and Local Government"
+    ],
+    "2012": [
+     "Department of the Interior and Local Government"
+    ],
+    "2013": [
+     "Department of the Interior and Local Government"
+    ],
+    "2014": [
+     "DEPARTMENT OF THE INTERIOR AND LOCAL GOVERNMENT"
+    ],
+    "2015": [
+     "Department of the Interior and Local Government (DILG)"
+    ],
+    "2016": [
+     "Department of the Interior and Local Government (DILG)"
+    ],
+    "2017": [
+     "Department of the Interior and Local Government (DILG)"
+    ],
+    "2018": [
+     "Department of the Interior and Local Government (DILG)"
+    ],
+    "2019": [
+     "DEPARTMENT OF THE INTERIOR AND LOCAL GOVERNMENT"
+    ],
+    "2020": [
+     "Department of the Interior and Local Government (DILG)"
+    ],
+    "2021": [
+     "Department of the Interior and Local Government (DILG)"
+    ],
+    "2022": [
+     "Department of the Interior and Local Government (DILG)"
+    ],
+    "2023": [
+     "Department of the Interior and Local Government (DILG)"
+    ],
+    "2024": [
+     "Department of the Interior and Local Government (DILG)"
+    ],
+    "2025": [
+     "Department of the Interior and Local Government (DILG)"
+    ],
+    "2026": [
+     "Department of the Interior and Local Government (DILG)"
+    ]
+   }
+  },
+  "15": {
+   "id": "15",
+   "description": "Department of Justice (DOJ)",
+   "years": {
+    "2000": 4063029000,
+    "2001": null,
+    "2002": 4781313000,
+    "2003": 4118478000,
+    "2004": null,
+    "2005": 4635929000,
+    "2006": null,
+    "2007": 5396605000,
+    "2008": 6285143000,
+    "2009": 6602845000,
+    "2010": 6426299000,
+    "2011": 7152031000,
+    "2012": 8656728000,
+    "2013": 10193420000,
+    "2014": 10903778000,
+    "2015": 11325550000,
+    "2016": 12966075000,
+    "2017": 15579477000,
+    "2018": 18465223000,
+    "2019": 21606856000,
+    "2020": 23465112000,
+    "2021": 24606851000,
+    "2022": 26682044000,
+    "2023": 30109609000,
+    "2024": 38238947000,
+    "2025": 42188372000,
+    "2026": 45524890000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF JUSTICE"
+    ],
+    "2002": [
+     "DEPARTMENT OF JUSTICE"
+    ],
+    "2003": [
+     "DEPARTMENT OF JUSTICE"
+    ],
+    "2005": [
+     "DEPARTMENT OF JUSTICE"
+    ],
+    "2007": [
+     "DEPARTMENT OF JUSTICE"
+    ],
+    "2008": [
+     "DEPARTMENT OF JUSTICE"
+    ],
+    "2009": [
+     "Department of Justice"
+    ],
+    "2010": [
+     "Department of Justice"
+    ],
+    "2011": [
+     "Department of Justice"
+    ],
+    "2012": [
+     "Department of Justice"
+    ],
+    "2013": [
+     "Department of Justice"
+    ],
+    "2014": [
+     "DEPARTMENT OF JUSTICE"
+    ],
+    "2015": [
+     "Department of Justice (DOJ)"
+    ],
+    "2016": [
+     "Department of Justice (DOJ)"
+    ],
+    "2017": [
+     "Department of Justice (DOJ)"
+    ],
+    "2018": [
+     "Department of Justice (DOJ)"
+    ],
+    "2019": [
+     "DEPARTMENT OF JUSTICE"
+    ],
+    "2020": [
+     "Department of Justice (DOJ)"
+    ],
+    "2021": [
+     "Department of Justice (DOJ)"
+    ],
+    "2022": [
+     "Department of Justice (DOJ)"
+    ],
+    "2023": [
+     "Department of Justice (DOJ)"
+    ],
+    "2024": [
+     "Department of Justice (DOJ)"
+    ],
+    "2025": [
+     "Department of Justice (DOJ)"
+    ],
+    "2026": [
+     "Department of Justice (DOJ)"
+    ]
+   }
+  },
+  "16": {
+   "id": "16",
+   "description": "Department of Labor and Employment (DOLE)",
+   "years": {
+    "2000": 4222703000,
+    "2001": null,
+    "2002": 4806731000,
+    "2003": 3695445000,
+    "2004": null,
+    "2005": 4328287000,
+    "2006": null,
+    "2007": 4890075000,
+    "2008": 6271776000,
+    "2009": 7011348000,
+    "2010": 6421359000,
+    "2011": 6397702000,
+    "2012": 6988041000,
+    "2013": 7834074000,
+    "2014": 12177273000,
+    "2015": 11550153000,
+    "2016": 18271757000,
+    "2017": 11438733000,
+    "2018": 11140284000,
+    "2019": 16362936000,
+    "2020": 17907698000,
+    "2021": 37127753000,
+    "2022": 51296621000,
+    "2023": 47200584000,
+    "2024": 61823078000,
+    "2025": 51754094000,
+    "2026": 61810699000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF LABOR AND EMPLOYMENT"
+    ],
+    "2002": [
+     "DEPARTMENT OF LABOR AND EMPLOYMENT"
+    ],
+    "2003": [
+     "DEPARTMENT OF LABOR AND EMPLOYMENT"
+    ],
+    "2005": [
+     "DEPARTMENT OF LABOR AND EMPLOYMENT"
+    ],
+    "2007": [
+     "DEPARTMENT OF LABOR AND EMPLOYMENT"
+    ],
+    "2008": [
+     "DEPARTMENT OF LABOR AND EMPLOYMENT"
+    ],
+    "2009": [
+     "Department of Labor and Employment"
+    ],
+    "2010": [
+     "Department of Labor and Employment"
+    ],
+    "2011": [
+     "Department of Labor and Employment"
+    ],
+    "2012": [
+     "Department of Labor and Employment"
+    ],
+    "2013": [
+     "Department of Labor and Employment"
+    ],
+    "2014": [
+     "DEPARTMENT OF LABOR AND EMPLOYMENT"
+    ],
+    "2015": [
+     "Department of Labor and Employment (DOLE)"
+    ],
+    "2016": [
+     "Department of Labor and Employment (DOLE)"
+    ],
+    "2017": [
+     "Department of Labor and Employment (DOLE)"
+    ],
+    "2018": [
+     "Department of Labor and Employment (DOLE)"
+    ],
+    "2019": [
+     "DEPARTMENT OF LABOR AND EMPLOYMENT"
+    ],
+    "2020": [
+     "Department of Labor and Employment (DOLE)"
+    ],
+    "2021": [
+     "Department of Labor and Employment (DOLE)"
+    ],
+    "2022": [
+     "Department of Labor and Employment (DOLE)"
+    ],
+    "2023": [
+     "Department of Labor and Employment (DOLE)"
+    ],
+    "2024": [
+     "Department of Labor and Employment (DOLE)"
+    ],
+    "2025": [
+     "Department of Labor and Employment (DOLE)"
+    ],
+    "2026": [
+     "Department of Labor and Employment (DOLE)"
+    ]
+   }
+  },
+  "17": {
+   "id": "17",
+   "description": "Department of National Defense (DND)",
+   "years": {
+    "2000": 53603930000,
+    "2001": null,
+    "2002": 60244381000,
+    "2003": 40038541000,
+    "2004": null,
+    "2005": 46036935000,
+    "2006": null,
+    "2007": 49341721000,
+    "2008": 50927127000,
+    "2009": 56483128000,
+    "2010": 57670254000,
+    "2011": 104504921000,
+    "2012": 106905022000,
+    "2013": 80420311000,
+    "2014": 82265071000,
+    "2015": 99924639000,
+    "2016": 117521116000,
+    "2017": 137182823000,
+    "2018": 149698732000,
+    "2019": 186222193000,
+    "2020": 192056583000,
+    "2021": 205817505000,
+    "2022": 220861650000,
+    "2023": 204974445000,
+    "2024": 242394606000,
+    "2025": 275973823000,
+    "2026": 309996299000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF NATIONAL DEFENSE"
+    ],
+    "2002": [
+     "DEPARTMENT OF NATIONAL DEFENSE"
+    ],
+    "2003": [
+     "DEPARTMENT OF NATIONAL DEFENSE"
+    ],
+    "2005": [
+     "DEPARTMENT OF NATIONAL DEFENSE"
+    ],
+    "2007": [
+     "DEPARTMENT OF NATIONAL DEFENSE"
+    ],
+    "2008": [
+     "DEPARTMENT OF NATIONAL DEFENSE"
+    ],
+    "2009": [
+     "Department of National Defense"
+    ],
+    "2010": [
+     "Department of National Defense"
+    ],
+    "2011": [
+     "Department of National Defense"
+    ],
+    "2012": [
+     "Department of National Defense"
+    ],
+    "2013": [
+     "Department of National Defense"
+    ],
+    "2014": [
+     "DEPARTMENT OF NATIONAL DEFENSE"
+    ],
+    "2015": [
+     "Department of National Defense (DND)"
+    ],
+    "2016": [
+     "Department of National Defense (DND)"
+    ],
+    "2017": [
+     "DEPARTMENT OF NATIONAL DEFENSE (DND)"
+    ],
+    "2018": [
+     "Department of National Defense (DND)"
+    ],
+    "2019": [
+     "DEPARTMENT OF NATIONAL DEFENSE"
+    ],
+    "2020": [
+     "Department of National Defense (DND)"
+    ],
+    "2021": [
+     "Department of National Defense (DND)"
+    ],
+    "2022": [
+     "Department of National Defense (DND)"
+    ],
+    "2023": [
+     "Department of National Defense (DND)"
+    ],
+    "2024": [
+     "Department of National Defense (DND)"
+    ],
+    "2025": [
+     "Department of National Defense (DND)"
+    ],
+    "2026": [
+     "Department of National Defense (DND)"
+    ]
+   }
+  },
+  "18": {
+   "id": "18",
+   "description": "Department of Public Works and Highways (DPWH)",
+   "years": {
+    "2000": 52404945000,
+    "2001": null,
+    "2002": 48043263000,
+    "2003": 32756022000,
+    "2004": null,
+    "2005": 42472572000,
+    "2006": null,
+    "2007": 71223412000,
+    "2008": 94728959000,
+    "2009": 129890023000,
+    "2010": 126930988000,
+    "2011": 100826083000,
+    "2012": 109833405000,
+    "2013": 155517533000,
+    "2014": 206634047000,
+    "2015": 290470888000,
+    "2016": 384287164000,
+    "2017": 454721013000,
+    "2018": 637864483000,
+    "2019": 454016273000,
+    "2020": 581674912000,
+    "2021": 695672672000,
+    "2022": 786600136000,
+    "2023": 894165876000,
+    "2024": 997884938000,
+    "2025": 1088800308000,
+    "2026": 530898861000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF PUBLIC WORKS AND HIGHWAYS"
+    ],
+    "2002": [
+     "DEPARTMENT OF PUBLIC WORKS AND HIGHWAYS"
+    ],
+    "2003": [
+     "DEPARTMENT OF PUBLIC WORKS AND HIGHWAYS"
+    ],
+    "2005": [
+     "DEPARTMENT OF PUBLIC WORKS AND HIGHWAYS"
+    ],
+    "2007": [
+     "DEPARTMENT OF PUBLIC WORKS AND HIGHWAYS"
+    ],
+    "2008": [
+     "DEPARTMENT OF PUBLIC WORKS AND HIGHWAYS"
+    ],
+    "2009": [
+     "Department of Public Works and Highways"
+    ],
+    "2010": [
+     "Department of Public Works and Highways"
+    ],
+    "2011": [
+     "Department of Public Works and Highways"
+    ],
+    "2012": [
+     "Department of Public Works and Highways"
+    ],
+    "2013": [
+     "Department of Public Works and Highways"
+    ],
+    "2014": [
+     "DEPARTMENT OF PUBLIC WORKS AND HIGHWAYS"
+    ],
+    "2015": [
+     "Department of Public Works and Highways (DPWH)"
+    ],
+    "2016": [
+     "Department of Public Works and Highways (DPWH)"
+    ],
+    "2017": [
+     "Department of Public Works and Highways (DPWH)"
+    ],
+    "2018": [
+     "Department of Public Works and Highways (DPWH)"
+    ],
+    "2019": [
+     "DEPARTMENT OF PUBLIC WORKS AND HIGHWAYS"
+    ],
+    "2020": [
+     "Department of Public Works and Highways (DPWH)"
+    ],
+    "2021": [
+     "Department of Public Works and Highways (DPWH)"
+    ],
+    "2022": [
+     "Department of Public Works and Highways (DPWH)"
+    ],
+    "2023": [
+     "Department of Public Works and Highways (DPWH)"
+    ],
+    "2024": [
+     "Department of Public Works and Highways (DPWH)"
+    ],
+    "2025": [
+     "Department of Public Works and Highways (DPWH)"
+    ],
+    "2026": [
+     "Department of Public Works and Highways (DPWH)"
+    ]
+   }
+  },
+  "19": {
+   "id": "19",
+   "description": "Department of Science and Technology (DOST)",
+   "years": {
+    "2000": 2787626000,
+    "2001": null,
+    "2002": 2819805000,
+    "2003": 2211771000,
+    "2004": null,
+    "2005": 2447880000,
+    "2006": null,
+    "2007": 3511319000,
+    "2008": 5410084000,
+    "2009": 5675130000,
+    "2010": 5233936000,
+    "2011": 5989859000,
+    "2012": 9139458000,
+    "2013": 9915265000,
+    "2014": 11928821000,
+    "2015": 17577814000,
+    "2016": 18029275000,
+    "2017": 20773016000,
+    "2018": 21020142000,
+    "2019": 20018936000,
+    "2020": 20523615000,
+    "2021": 25187979000,
+    "2022": 24268189000,
+    "2023": 24834334000,
+    "2024": 27217199000,
+    "2025": 28994673000,
+    "2026": 32124367000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF SCIENCE AND TECHNOLOGY"
+    ],
+    "2002": [
+     "DEPARTMENT OF SCIENCE AND TECHNOLOGY"
+    ],
+    "2003": [
+     "DEPARTMENT OF SCIENCE AND TECHNOLOGY"
+    ],
+    "2005": [
+     "DEPARTMENT OF SCIENCE AND TECHNOLOGY"
+    ],
+    "2007": [
+     "DEPARTMENT OF SCIENCE AND TECHNOLOGY"
+    ],
+    "2008": [
+     "DEPARTMENT OF SCIENCE AND TECHNOLOGY"
+    ],
+    "2009": [
+     "Department of Science and Technology"
+    ],
+    "2010": [
+     "Department of Science and Technology"
+    ],
+    "2011": [
+     "Department of Science and Technology"
+    ],
+    "2012": [
+     "Department of Science and Technology"
+    ],
+    "2013": [
+     "Department of Science and Technology"
+    ],
+    "2014": [
+     "DEPARTMENT OF SCIENCE AND TECHNOLOGY"
+    ],
+    "2015": [
+     "Department of Science and Technology (DOST)"
+    ],
+    "2016": [
+     "Department of Science and Technology (DOST)"
+    ],
+    "2017": [
+     "Department of Science and Technology (DOST)"
+    ],
+    "2018": [
+     "Department of Science and Technology (DOST)"
+    ],
+    "2019": [
+     "DEPARTMENT OF SCIENCE AND TECHNOLOGY"
+    ],
+    "2020": [
+     "Department of Science and Technology (DOST)"
+    ],
+    "2021": [
+     "Department of Science and Technology (DOST)"
+    ],
+    "2022": [
+     "Department of Science and Technology (DOST)"
+    ],
+    "2023": [
+     "Department of Science and Technology (DOST)"
+    ],
+    "2024": [
+     "Department of Science and Technology (DOST)"
+    ],
+    "2025": [
+     "Department of Science and Technology (DOST)"
+    ],
+    "2026": [
+     "Department of Science and Technology (DOST)"
+    ]
+   }
+  },
+  "20": {
+   "id": "20",
+   "description": "Department of Social Welfare and Development (DSWD)",
+   "years": {
+    "2000": 1614024000,
+    "2001": null,
+    "2002": 2155778000,
+    "2003": 1807641000,
+    "2004": null,
+    "2005": 2285681000,
+    "2006": null,
+    "2007": 3557116000,
+    "2008": 4848513000,
+    "2009": 10623500000,
+    "2010": 15314440000,
+    "2011": 34254658000,
+    "2012": 48772175000,
+    "2013": 56333858000,
+    "2014": 83304463000,
+    "2015": 108077730000,
+    "2016": 110816621000,
+    "2017": 128301467000,
+    "2018": 141814436000,
+    "2019": 141164046000,
+    "2020": 164022505000,
+    "2021": 176890261000,
+    "2022": 205001435000,
+    "2023": 199511168000,
+    "2024": 248108908000,
+    "2025": 217537017000,
+    "2026": 270189401000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF SOCIAL WELFARE AND DEVELOPMENT"
+    ],
+    "2002": [
+     "DEPARTMENT OF SOCIAL WELFARE AND DEVELOPMENT"
+    ],
+    "2003": [
+     "DEPARTMENT OF SOCIAL WELFARE AND DEVELOPMENT"
+    ],
+    "2005": [
+     "DEPARTMENT OF SOCIAL WELFARE AND DEVELOPMENT"
+    ],
+    "2007": [
+     "DEPARTMENT OF SOCIAL WELFARE AND DEVELOPMENT"
+    ],
+    "2008": [
+     "DEPARTMENT OF SOCIAL WELFARE AND DEVELOPMENT"
+    ],
+    "2009": [
+     "Department of Social Welfare and Development"
+    ],
+    "2010": [
+     "Department of Social Welfare and Development"
+    ],
+    "2011": [
+     "Department of Social Welfare and Development"
+    ],
+    "2012": [
+     "Department of Social Welfare and Development"
+    ],
+    "2013": [
+     "Department of Social Welfare and Development"
+    ],
+    "2014": [
+     "DEPARTMENT OF SOCIAL WELFARE AND DEVELOPMENT"
+    ],
+    "2015": [
+     "Department of Social Welfare and Development (DSWD)"
+    ],
+    "2016": [
+     "Department of Social Welfare and Development (DSWD)"
+    ],
+    "2017": [
+     "Department of Social Welfare and Development (DSWD)"
+    ],
+    "2018": [
+     "Department of Social Welfare and Development (DSWD)"
+    ],
+    "2019": [
+     "DEPARTMENT OF SOCIAL WELFARE AND DEVELOPMENT"
+    ],
+    "2020": [
+     "Department of Social Welfare and Development (DSWD)"
+    ],
+    "2021": [
+     "Department of Social Welfare and Development (DSWD)"
+    ],
+    "2022": [
+     "Department of Social Welfare and Development (DSWD)"
+    ],
+    "2023": [
+     "Department of Social Welfare and Development (DSWD)"
+    ],
+    "2024": [
+     "Department of Social Welfare and Development (DSWD)"
+    ],
+    "2025": [
+     "Department of Social Welfare and Development (DSWD)"
+    ],
+    "2026": [
+     "Department of Social Welfare and Development (DSWD)"
+    ]
+   }
+  },
+  "21": {
+   "id": "21",
+   "description": "Department of Tourism (DOT)",
+   "years": {
+    "2000": 797090000,
+    "2001": null,
+    "2002": 895066000,
+    "2003": 699547000,
+    "2004": null,
+    "2005": 1121727000,
+    "2006": null,
+    "2007": 1547064000,
+    "2008": 1643161000,
+    "2009": 2002364000,
+    "2010": 1584593000,
+    "2011": 1431532000,
+    "2012": 1631763000,
+    "2013": 2783546000,
+    "2014": 1994061000,
+    "2015": 2478718000,
+    "2016": 3619744000,
+    "2017": 2529472000,
+    "2018": 3483747000,
+    "2019": 3380794000,
+    "2020": 4057580000,
+    "2021": 3131285000,
+    "2022": 2794350000,
+    "2023": 3786260000,
+    "2024": 3492009000,
+    "2025": 3897609000,
+    "2026": 4225126000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF TOURISM"
+    ],
+    "2002": [
+     "DEPARTMENT OF TOURISM"
+    ],
+    "2003": [
+     "DEPARTMENT OF TOURISM"
+    ],
+    "2005": [
+     "DEPARTMENT OF TOURISM"
+    ],
+    "2007": [
+     "DEPARTMENT OF TOURISM"
+    ],
+    "2008": [
+     "DEPARTMENT OF TOURISM"
+    ],
+    "2009": [
+     "Department of Tourism"
+    ],
+    "2010": [
+     "Department of Tourism"
+    ],
+    "2011": [
+     "Department of Tourism"
+    ],
+    "2012": [
+     "Department of Tourism"
+    ],
+    "2013": [
+     "Department of Tourism"
+    ],
+    "2014": [
+     "DEPARTMENT OF TOURISM"
+    ],
+    "2015": [
+     "Department of Tourism (DOT)"
+    ],
+    "2016": [
+     "Department of Tourism (DOT)"
+    ],
+    "2017": [
+     "Department of Tourism (DOT)"
+    ],
+    "2018": [
+     "Department of Tourism (DOT)"
+    ],
+    "2019": [
+     "DEPARTMENT OF TOURISM"
+    ],
+    "2020": [
+     "Department of Tourism (DOT)"
+    ],
+    "2021": [
+     "Department of Tourism (DOT)"
+    ],
+    "2022": [
+     "Department of Tourism (DOT)"
+    ],
+    "2023": [
+     "Department of Tourism (DOT)"
+    ],
+    "2024": [
+     "Department of Tourism (DOT)"
+    ],
+    "2025": [
+     "Department of Tourism (DOT)"
+    ],
+    "2026": [
+     "Department of Tourism (DOT)"
+    ]
+   }
+  },
+  "22": {
+   "id": "22",
+   "description": "Department of Trade and Industry (DTI)",
+   "years": {
+    "2000": 1682645000,
+    "2001": null,
+    "2002": 1812732000,
+    "2003": 1641542000,
+    "2004": null,
+    "2005": 1979356000,
+    "2006": null,
+    "2007": 2179465000,
+    "2008": 2485417000,
+    "2009": 2925262000,
+    "2010": 2443734000,
+    "2011": 2488626000,
+    "2012": 2604563000,
+    "2013": 3544400000,
+    "2014": 4406338000,
+    "2015": 3734308000,
+    "2016": 4189316000,
+    "2017": 4676881000,
+    "2018": 5861839000,
+    "2019": 18703162000,
+    "2020": 21355387000,
+    "2021": 21859317000,
+    "2022": 22397725000,
+    "2023": 6577491000,
+    "2024": 8887406000,
+    "2025": 9699094000,
+    "2026": 10161910000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF TRADE AND INDUSTRY"
+    ],
+    "2002": [
+     "DEPARTMENT OF TRADE AND INDUSTRY"
+    ],
+    "2003": [
+     "DEPARTMENT OF TRADE AND INDUSTRY"
+    ],
+    "2005": [
+     "DEPARTMENT OF TRADE AND INDUSTRY"
+    ],
+    "2007": [
+     "DEPARTMENT OF TRADE AND INDUSTRY"
+    ],
+    "2008": [
+     "DEPARTMENT OF TRADE AND INDUSTRY"
+    ],
+    "2009": [
+     "Department of Trade and Industry"
+    ],
+    "2010": [
+     "Department of Trade and Industry"
+    ],
+    "2011": [
+     "Department of Trade and Industry"
+    ],
+    "2012": [
+     "Department of Trade and Industry"
+    ],
+    "2013": [
+     "Department of Trade and Industry"
+    ],
+    "2014": [
+     "DEPARTMENT OF TRADE AND INDUSTRY"
+    ],
+    "2015": [
+     "Department of Trade and Industry (DTI)"
+    ],
+    "2016": [
+     "Department of Trade and Industry (DTI)"
+    ],
+    "2017": [
+     "Department of Trade and Industry (DTI)"
+    ],
+    "2018": [
+     "Department of Trade and Industry (DTI)"
+    ],
+    "2019": [
+     "DEPARTMENT OF TRADE AND INDUSTRY"
+    ],
+    "2020": [
+     "Department of Trade and Industry (DTI)"
+    ],
+    "2021": [
+     "Department of Trade and Industry (DTI)"
+    ],
+    "2022": [
+     "Department of Trade and Industry (DTI)"
+    ],
+    "2023": [
+     "Department of Trade and Industry (DTI)"
+    ],
+    "2024": [
+     "Department of Trade and Industry (DTI)"
+    ],
+    "2025": [
+     "Department of Trade and Industry (DTI)"
+    ],
+    "2026": [
+     "Department of Trade and Industry (DTI)"
+    ]
+   }
+  },
+  "24": {
+   "id": "24",
+   "description": "National Economic and Development Authority (NEDA)",
+   "years": {
+    "2000": 2254228000,
+    "2001": null,
+    "2002": 1605077000,
+    "2003": 1652259000,
+    "2004": null,
+    "2005": 1212870000,
+    "2006": null,
+    "2007": 1738808000,
+    "2008": 1726779000,
+    "2009": 2281980000,
+    "2010": 4014802000,
+    "2011": 2100550000,
+    "2012": 2836893000,
+    "2013": 4959736000,
+    "2014": 3904430000,
+    "2015": 6272780000,
+    "2016": 5637609000,
+    "2017": 5286633000,
+    "2018": 8929242000,
+    "2019": 8478646000,
+    "2020": 12132306000,
+    "2021": 11410931000,
+    "2022": 13867104000,
+    "2023": 13238940000,
+    "2024": 12234002000,
+    "2025": 12634992000,
+    "2026": 13951130000
+   },
+   "names": {
+    "2000": [
+     "NATIONAL ECONOMIC AND DEVELOPMENT AUTHORITY"
+    ],
+    "2002": [
+     "NATIONAL ECONOMIC AND DEVELOPMENT AUTHORITY"
+    ],
+    "2003": [
+     "NATIONAL ECONOMIC AND DEVELOPMENT AUTHORITY"
+    ],
+    "2005": [
+     "NATIONAL ECONOMIC AND DEVELOPMENT AUTHORITY"
+    ],
+    "2007": [
+     "NATIONAL ECONOMIC AND DEVELOPMENT AUTHORITY"
+    ],
+    "2008": [
+     "NATIONAL ECONOMIC AND DEVELOPMENT AUTHORITY"
+    ],
+    "2009": [
+     "National Economic and Development Authority"
+    ],
+    "2010": [
+     "National Economic and Development Authority"
+    ],
+    "2011": [
+     "National Economic and Development Authority"
+    ],
+    "2012": [
+     "National Economic and Development Authority"
+    ],
+    "2013": [
+     "National Economic and Development Authority"
+    ],
+    "2014": [
+     "NATIONAL ECONOMIC AND DEVELOPMENT AUTHORITY"
+    ],
+    "2015": [
+     "National Economic and Development Authority (NEDA)"
+    ],
+    "2016": [
+     "National Economic and Development Authority (NEDA)"
+    ],
+    "2017": [
+     "National Economic and Development Authority (NEDA)"
+    ],
+    "2018": [
+     "National Economic and Development Authority (NEDA)"
+    ],
+    "2019": [
+     "NATIONAL ECONOMIC AND DEVELOPMENT AUTHORITY"
+    ],
+    "2020": [
+     "National Economic and Development Authority (NEDA)"
+    ],
+    "2021": [
+     "National Economic and Development Authority (NEDA)"
+    ],
+    "2022": [
+     "National Economic and Development Authority (NEDA)"
+    ],
+    "2023": [
+     "National Economic and Development Authority (NEDA)"
+    ],
+    "2024": [
+     "National Economic and Development Authority (NEDA)"
+    ],
+    "2025": [
+     "National Economic and Development Authority (NEDA)"
+    ],
+    "2026": [
+     "Department of Economy, Planning, and Development (DEPDev)"
+    ]
+   }
+  },
+  "25": {
+   "id": "25",
+   "description": "Presidential Communications Office (PCO)",
+   "years": {
+    "2000": null,
+    "2001": null,
+    "2002": 804794000,
+    "2003": 691782000,
+    "2004": null,
+    "2005": 808391000,
+    "2006": null,
+    "2007": 845966000,
+    "2008": 840285000,
+    "2009": 924246000,
+    "2010": 1119487000,
+    "2011": 929598000,
+    "2012": 997439000,
+    "2013": 1252238000,
+    "2014": 1128359000,
+    "2015": 1111145000,
+    "2016": 1201666000,
+    "2017": 1322735000,
+    "2018": 1380993000,
+    "2019": 1455355000,
+    "2020": 1757722000,
+    "2021": 1617825000,
+    "2022": 2019061000,
+    "2023": 1130587000,
+    "2024": 2356142000,
+    "2025": 2168934000,
+    "2026": 2549948000
+   },
+   "names": {
+    "2002": [
+     "OFFICE OF THE PRESS SECRETARY"
+    ],
+    "2003": [
+     "OFFICE OF THE PRESS SECRETARY"
+    ],
+    "2005": [
+     "OFFICE OF THE PRESS SECRETARY"
+    ],
+    "2007": [
+     "OFFICE OF THE PRESS SECRETARY"
+    ],
+    "2008": [
+     "OFFICE OF THE PRESS SECRETARY"
+    ],
+    "2009": [
+     "Office of the Press Secretary"
+    ],
+    "2010": [
+     "Office of the Press Secretary"
+    ],
+    "2011": [
+     "Presidential Communications Operations Office"
+    ],
+    "2012": [
+     "Presidential Communications Operations Office"
+    ],
+    "2013": [
+     "Presidential Communications Operations Office"
+    ],
+    "2014": [
+     "PRESIDENTIAL COMMUNICATIONS OPERATIONS OFFICE"
+    ],
+    "2015": [
+     "Presidential Communications Operations Office (PCOO)"
+    ],
+    "2016": [
+     "Presidential Communications Operations Office (PCOO)"
+    ],
+    "2017": [
+     "Presidential Communications Operations Office (PCOO)"
+    ],
+    "2018": [
+     "Presidential Communications Operations Office (PCOO)"
+    ],
+    "2019": [
+     "PRESIDENTIAL COMMUNICATIONS OPERATIONS OFFICE"
+    ],
+    "2020": [
+     "Presidential Communications Operations Office (PCOO)"
+    ],
+    "2021": [
+     "Presidential Communications Operations Office (PCOO)"
+    ],
+    "2022": [
+     "Presidential Communications Operations Office (PCOO)"
+    ],
+    "2023": [
+     "Office of the Press Secretary (OPS)"
+    ],
+    "2024": [
+     "Presidential Communications Office (PCO)"
+    ],
+    "2025": [
+     "Presidential Communications Office (PCO)"
+    ],
+    "2026": [
+     "Presidential Communications Office (PCO)"
+    ]
+   }
+  },
+  "26": {
+   "id": "26",
+   "description": "Other Executive Offices (OEOs)",
+   "years": {
+    "2000": 5265583000,
+    "2001": null,
+    "2002": 5097907000,
+    "2003": 3383556000,
+    "2004": null,
+    "2005": 3783169000,
+    "2006": null,
+    "2007": 4017031000,
+    "2008": 4537938000,
+    "2009": 4885628000,
+    "2010": 5498835000,
+    "2011": 4360446000,
+    "2012": 6700992000,
+    "2013": 9455661000,
+    "2014": 13755995000,
+    "2015": 10583698000,
+    "2016": 14496944000,
+    "2017": 43399997000,
+    "2018": 74758961000,
+    "2019": 66509258000,
+    "2020": 61762823000,
+    "2021": 67130828000,
+    "2022": 47437703000,
+    "2023": 50596066000,
+    "2024": 64950823000,
+    "2025": 65270027000,
+    "2026": 82391203000
+   },
+   "names": {
+    "2000": [
+     "OTHER EXECUTIVE OFFICES"
+    ],
+    "2002": [
+     "OTHER EXECUTIVE OFFICES"
+    ],
+    "2003": [
+     "OTHER EXECUTIVE OFFICES"
+    ],
+    "2005": [
+     "OTHER EXECUTIVE OFFICES"
+    ],
+    "2007": [
+     "OTHER EXECUTIVE OFFICES"
+    ],
+    "2008": [
+     "OTHER EXECUTIVE OFFICES"
+    ],
+    "2009": [
+     "Other Executive Offices"
+    ],
+    "2010": [
+     "Other Executive Offices"
+    ],
+    "2011": [
+     "Other Executive Offices"
+    ],
+    "2012": [
+     "Other Executive Offices"
+    ],
+    "2013": [
+     "Other Executive Offices"
+    ],
+    "2014": [
+     "OTHER EXECUTIVE OFFICES"
+    ],
+    "2015": [
+     "Other Executive Offices"
+    ],
+    "2016": [
+     "Other Executive Offices"
+    ],
+    "2017": [
+     "Other Executive Offices"
+    ],
+    "2018": [
+     "Other Executive Offices"
+    ],
+    "2019": [
+     "OTHER EXECUTIVE OFFICES"
+    ],
+    "2020": [
+     "Other Executive Offices (OEOs)"
+    ],
+    "2021": [
+     "Other Executive Offices (OEOs)"
+    ],
+    "2022": [
+     "Other Executive Offices (OEOs)"
+    ],
+    "2023": [
+     "Other Executive Offices (OEOs)"
+    ],
+    "2024": [
+     "Other Executive Offices (OEOs)"
+    ],
+    "2025": [
+     "Other Executive Offices (OEOs)"
+    ],
+    "2026": [
+     "Other Executive Offices (OEOs)"
+    ]
+   }
+  },
+  "28": {
+   "id": "28",
+   "description": "Joint Legislative-Executive Councils (JLEC)",
+   "years": {
+    "2000": null,
+    "2001": null,
+    "2002": 3000000,
+    "2003": 3000000,
+    "2004": null,
+    "2005": 1616000,
+    "2006": null,
+    "2007": 1616000,
+    "2008": 1626000,
+    "2009": 1771000,
+    "2010": 1300000,
+    "2011": 2185000,
+    "2012": 2137000,
+    "2013": 2137000,
+    "2014": 4167000,
+    "2015": 2897000,
+    "2016": 2883000,
+    "2017": 3335000,
+    "2018": 3609000,
+    "2019": 3755000,
+    "2020": 4643000,
+    "2021": 4160000,
+    "2022": 4290000,
+    "2023": 3088000,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "names": {
+    "2002": [
+     "JOINT LEGISLATIVE-EXECUTIVE COUNCILS"
+    ],
+    "2003": [
+     "JOINT LEGISLATIVE-EXECUTIVE COUNCILS"
+    ],
+    "2005": [
+     "JOINT LEGISLATIVE-EXECUTIVE COUNCILS"
+    ],
+    "2007": [
+     "JOINT LEGISLATIVE-EXECUTIVE COUNCILS"
+    ],
+    "2008": [
+     "JOINT LEGISLATIVE-EXECUTIVE COUNCILS"
+    ],
+    "2009": [
+     "Joint Legislative-Executive Councils"
+    ],
+    "2010": [
+     "Joint Legislative-Executive Councils"
+    ],
+    "2011": [
+     "Joint Legislative-Executive Councils"
+    ],
+    "2012": [
+     "Joint Legislative-Executive Councils"
+    ],
+    "2013": [
+     "Joint Legislative-Executive Councils"
+    ],
+    "2014": [
+     "JOINT LEGISLATIVE-EXECUTIVE COUNCILS"
+    ],
+    "2015": [
+     "Joint Legislative-Executive Councils"
+    ],
+    "2016": [
+     "Joint Legislative-Executive Councils"
+    ],
+    "2017": [
+     "Joint Legislative-Executive Councils"
+    ],
+    "2018": [
+     "Joint Legislative-Executive Councils"
+    ],
+    "2019": [
+     "JOINT LEGISLATIVE-EXECUTIVE COUNCILS"
+    ],
+    "2020": [
+     "Joint Legislative-Executive Councils (JLEC)"
+    ],
+    "2021": [
+     "Joint Legislative-Executive Councils (JLEC)"
+    ],
+    "2022": [
+     "Joint Legislative-Executive Councils (JLEC)"
+    ],
+    "2023": [
+     "Joint Legislative-Executive Councils (JLEC)"
+    ]
+   }
+  },
+  "29": {
+   "id": "29",
+   "description": "The Judiciary (JUD)",
+   "years": {
+    "2000": 6278069000,
+    "2001": null,
+    "2002": 7129127000,
+    "2003": 7073775000,
+    "2004": null,
+    "2005": 7523732000,
+    "2006": null,
+    "2007": 9355771000,
+    "2008": 10274798000,
+    "2009": 12680044000,
+    "2010": 12662661000,
+    "2011": 13621518000,
+    "2012": 15075891000,
+    "2013": 17006107000,
+    "2014": 18559816000,
+    "2015": 20260782000,
+    "2016": 26007288000,
+    "2017": 31851121000,
+    "2018": 34363599000,
+    "2019": 38459145000,
+    "2020": 41233143000,
+    "2021": 45310160000,
+    "2022": 46983010000,
+    "2023": 54905121000,
+    "2024": 60176180000,
+    "2025": 64012900000,
+    "2026": 70610869000
+   },
+   "names": {
+    "2000": [
+     "THE JUDICIARY"
+    ],
+    "2002": [
+     "THE JUDICIARY"
+    ],
+    "2003": [
+     "THE JUDICIARY"
+    ],
+    "2005": [
+     "THE JUDICIARY"
+    ],
+    "2007": [
+     "THE JUDICIARY"
+    ],
+    "2008": [
+     "THE JUDICIARY"
+    ],
+    "2009": [
+     "The Judiciary"
+    ],
+    "2010": [
+     "The Judiciary"
+    ],
+    "2011": [
+     "The Judiciary"
+    ],
+    "2012": [
+     "The Judiciary"
+    ],
+    "2013": [
+     "The Judiciary"
+    ],
+    "2014": [
+     "THE JUDICIARY"
+    ],
+    "2015": [
+     "The Judiciary"
+    ],
+    "2016": [
+     "The Judiciary"
+    ],
+    "2017": [
+     "The Judiciary"
+    ],
+    "2018": [
+     "The Judiciary"
+    ],
+    "2019": [
+     "THE JUDICIARY"
+    ],
+    "2020": [
+     "The Judiciary (JUD)"
+    ],
+    "2021": [
+     "The Judiciary (JUD)"
+    ],
+    "2022": [
+     "The Judiciary (JUD)"
+    ],
+    "2023": [
+     "The Judiciary (JUD)"
+    ],
+    "2024": [
+     "The Judiciary (JUD)"
+    ],
+    "2025": [
+     "The Judiciary (JUD)"
+    ],
+    "2026": [
+     "The Judiciary (JUD)"
+    ]
+   }
+  },
+  "30": {
+   "id": "30",
+   "description": "Civil Service Commission (CSC)",
+   "years": {
+    "2000": 454408000,
+    "2001": null,
+    "2002": 488135000,
+    "2003": 442641000,
+    "2004": null,
+    "2005": 472624000,
+    "2006": null,
+    "2007": 508078000,
+    "2008": 509495000,
+    "2009": 602312000,
+    "2010": 610506000,
+    "2011": 666852000,
+    "2012": 777248000,
+    "2013": 934679000,
+    "2014": 1213353000,
+    "2015": 1114273000,
+    "2016": 1254964000,
+    "2017": 1340944000,
+    "2018": 1561560000,
+    "2019": 1801810000,
+    "2020": 1792069000,
+    "2021": 1881434000,
+    "2022": 1969425000,
+    "2023": 2154485000,
+    "2024": 2342621000,
+    "2025": 2883229000,
+    "2026": 3001212000
+   },
+   "names": {
+    "2000": [
+     "CIVIL SERVICE COMMISSION"
+    ],
+    "2002": [
+     "CIVIL SERVICE COMMISSION"
+    ],
+    "2003": [
+     "CIVIL SERVICE COMMISSION"
+    ],
+    "2005": [
+     "CIVIL SERVICE COMMISSION"
+    ],
+    "2007": [
+     "CIVIL SERVICE COMMISSION"
+    ],
+    "2008": [
+     "CIVIL SERVICE COMMISSION"
+    ],
+    "2009": [
+     "Civil Service Commission"
+    ],
+    "2010": [
+     "Civil Service Commission"
+    ],
+    "2011": [
+     "Civil Service Commission"
+    ],
+    "2012": [
+     "Civil Service Commission"
+    ],
+    "2013": [
+     "Civil Service Commission"
+    ],
+    "2014": [
+     "CIVIL SERVICE COMMISSION"
+    ],
+    "2015": [
+     "Civil Service Commission (CSC)"
+    ],
+    "2016": [
+     "Civil Service Commission (CSC)"
+    ],
+    "2017": [
+     "Civil Service Commission (CSC)"
+    ],
+    "2018": [
+     "Civil Service Commission (CSC)"
+    ],
+    "2019": [
+     "CIVIL SERVICE COMMISSION"
+    ],
+    "2020": [
+     "Civil Service Commission (CSC)"
+    ],
+    "2021": [
+     "Civil Service Commission (CSC)"
+    ],
+    "2022": [
+     "Civil Service Commission (CSC)"
+    ],
+    "2023": [
+     "Civil Service Commission (CSC)"
+    ],
+    "2024": [
+     "Civil Service Commission (CSC)"
+    ],
+    "2025": [
+     "Civil Service Commission (CSC)"
+    ],
+    "2026": [
+     "Civil Service Commission (CSC)"
+    ]
+   }
+  },
+  "31": {
+   "id": "31",
+   "description": "Commission on Audit (COA)",
+   "years": {
+    "2000": 3377177000,
+    "2001": null,
+    "2002": 3679795000,
+    "2003": 3597308000,
+    "2004": null,
+    "2005": 3651306000,
+    "2006": null,
+    "2007": 3756965000,
+    "2008": 3803311000,
+    "2009": 3866061000,
+    "2010": 3825293000,
+    "2011": 4149634000,
+    "2012": 6634662000,
+    "2013": 7645389000,
+    "2014": 7969497000,
+    "2015": 7754238000,
+    "2016": 8929092000,
+    "2017": 10113277000,
+    "2018": 11228352000,
+    "2019": 11925988000,
+    "2020": 13086106000,
+    "2021": 14067536000,
+    "2022": 14662266000,
+    "2023": 13963272000,
+    "2024": 14366236000,
+    "2025": 13617340000,
+    "2026": 15610903000
+   },
+   "names": {
+    "2000": [
+     "COMMISSION ON AUDIT"
+    ],
+    "2002": [
+     "COMMISSION ON AUDIT"
+    ],
+    "2003": [
+     "COMMISSION ON AUDIT"
+    ],
+    "2005": [
+     "COMMISSION ON AUDIT"
+    ],
+    "2007": [
+     "COMMISSION ON AUDIT"
+    ],
+    "2008": [
+     "COMMISSION ON AUDIT"
+    ],
+    "2009": [
+     "Commission on Audit"
+    ],
+    "2010": [
+     "Commission on Audit"
+    ],
+    "2011": [
+     "Commission on Audit"
+    ],
+    "2012": [
+     "Commission on Audit"
+    ],
+    "2013": [
+     "Commission on Audit"
+    ],
+    "2014": [
+     "COMMISSION ON AUDIT"
+    ],
+    "2015": [
+     "Commission on Audit (COA)"
+    ],
+    "2016": [
+     "Commission on Audit (COA)"
+    ],
+    "2017": [
+     "Commission on Audit (COA)"
+    ],
+    "2018": [
+     "Commission on Audit (COA)"
+    ],
+    "2019": [
+     "COMMISSION ON AUDIT"
+    ],
+    "2020": [
+     "Commission on Audit (COA)"
+    ],
+    "2021": [
+     "Commission on Audit (COA)"
+    ],
+    "2022": [
+     "Commission on Audit (COA)"
+    ],
+    "2023": [
+     "Commission on Audit (COA)"
+    ],
+    "2024": [
+     "Commission on Audit (COA)"
+    ],
+    "2025": [
+     "Commission on Audit (COA)"
+    ],
+    "2026": [
+     "Commission on Audit (COA)"
+    ]
+   }
+  },
+  "32": {
+   "id": "32",
+   "description": "Commission on Elections (COMELEC)",
+   "years": {
+    "2000": 2254558000,
+    "2001": null,
+    "2002": 2793512000,
+    "2003": 2043840000,
+    "2004": null,
+    "2005": 1305923000,
+    "2006": null,
+    "2007": 9167962000,
+    "2008": 4282485000,
+    "2009": 5439686000,
+    "2010": 10432683000,
+    "2011": 2255445000,
+    "2012": 10026978000,
+    "2013": 8265743000,
+    "2014": 2735321000,
+    "2015": 16814910000,
+    "2016": 16004848000,
+    "2017": 3117137000,
+    "2018": 15932547000,
+    "2019": 10178729000,
+    "2020": 4043226000,
+    "2021": 14815258000,
+    "2022": 26928529000,
+    "2023": 5972914000,
+    "2024": 40340400000,
+    "2025": 35502671000,
+    "2026": 20196313000
+   },
+   "names": {
+    "2000": [
+     "COMMISSION ON ELECTIONS"
+    ],
+    "2002": [
+     "COMMISSION ON ELECTIONS"
+    ],
+    "2003": [
+     "COMMISSION ON ELECTIONS"
+    ],
+    "2005": [
+     "COMMISSION ON ELECTIONS"
+    ],
+    "2007": [
+     "COMMISSION ON ELECTIONS"
+    ],
+    "2008": [
+     "COMMISSION ON ELECTIONS"
+    ],
+    "2009": [
+     "Commission on Elections"
+    ],
+    "2010": [
+     "Commission on Elections"
+    ],
+    "2011": [
+     "Commission on Elections"
+    ],
+    "2012": [
+     "Commission on Elections"
+    ],
+    "2013": [
+     "Commission on Elections"
+    ],
+    "2014": [
+     "COMMISSION ON ELECTIONS"
+    ],
+    "2015": [
+     "Commission on Elections (COMELEC)"
+    ],
+    "2016": [
+     "Commission on Elections (COMELEC)"
+    ],
+    "2017": [
+     "Commission on Elections (COMELEC)"
+    ],
+    "2018": [
+     "Commission on Elections (COMELEC)"
+    ],
+    "2019": [
+     "COMMISSION ON ELECTIONS"
+    ],
+    "2020": [
+     "Commission on Elections (COMELEC)"
+    ],
+    "2021": [
+     "Commission on Elections (COMELEC)"
+    ],
+    "2022": [
+     "Commission on Elections (COMELEC)"
+    ],
+    "2023": [
+     "Commission on Elections (COMELEC)"
+    ],
+    "2024": [
+     "Commission on Elections (COMELEC)"
+    ],
+    "2025": [
+     "Commission on Elections (COMELEC)"
+    ],
+    "2026": [
+     "Commission on Elections (COMELEC)"
+    ]
+   }
+  },
+  "33": {
+   "id": "33",
+   "description": "Office of the Ombudsman (OMB)",
+   "years": {
+    "2000": null,
+    "2001": null,
+    "2002": 458051000,
+    "2003": 392076000,
+    "2004": null,
+    "2005": 647539000,
+    "2006": null,
+    "2007": 936394000,
+    "2008": 953627000,
+    "2009": 1325955000,
+    "2010": 1064270000,
+    "2011": 1031901000,
+    "2012": 1308746000,
+    "2013": 1666400000,
+    "2014": 1732334000,
+    "2015": 1821694000,
+    "2016": 2001880000,
+    "2017": 2221859000,
+    "2018": 2650851000,
+    "2019": 4585158000,
+    "2020": 4105784000,
+    "2021": 4621564000,
+    "2022": 4781159000,
+    "2023": 4787102000,
+    "2024": 5600153000,
+    "2025": 5872154000,
+    "2026": 6577491000
+   },
+   "names": {
+    "2002": [
+     "OFFICE OF THE OMBUDSMAN"
+    ],
+    "2003": [
+     "OFFICE OF THE OMBUDSMAN"
+    ],
+    "2005": [
+     "OFFICE OF THE OMBUDSMAN"
+    ],
+    "2007": [
+     "OFFICE OF THE OMBUDSMAN"
+    ],
+    "2008": [
+     "OFFICE OF THE OMBUDSMAN"
+    ],
+    "2009": [
+     "Office of the Ombudsman"
+    ],
+    "2010": [
+     "Office of the Ombudsman"
+    ],
+    "2011": [
+     "Office of the Ombudsman"
+    ],
+    "2012": [
+     "Office of the Ombudsman"
+    ],
+    "2013": [
+     "Office of the Ombudsman"
+    ],
+    "2014": [
+     "OFFICE OF THE OMBUDSMAN"
+    ],
+    "2015": [
+     "Office of the Ombudsman"
+    ],
+    "2016": [
+     "Office of the Ombudsman"
+    ],
+    "2017": [
+     "Office of the Ombudsman"
+    ],
+    "2018": [
+     "Office of the Ombudsman"
+    ],
+    "2019": [
+     "OFFICE OF THE OMBUDSMAN"
+    ],
+    "2020": [
+     "Office of the Ombudsman (OMB)"
+    ],
+    "2021": [
+     "Office of the Ombudsman (OMB)"
+    ],
+    "2022": [
+     "Office of the Ombudsman (OMB)"
+    ],
+    "2023": [
+     "Office of the Ombudsman (OMB)"
+    ],
+    "2024": [
+     "Office of the Ombudsman (OMB)"
+    ],
+    "2025": [
+     "Office of the Ombudsman (OMB)"
+    ],
+    "2026": [
+     "Office of the Ombudsman (OMB)"
+    ]
+   }
+  },
+  "34": {
+   "id": "34",
+   "description": "Commission on Human Rights (CHR)",
+   "years": {
+    "2000": null,
+    "2001": null,
+    "2002": 197424000,
+    "2003": 184244000,
+    "2004": null,
+    "2005": 197375000,
+    "2006": null,
+    "2007": 216491000,
+    "2008": 214269000,
+    "2009": 255278000,
+    "2010": 285889000,
+    "2011": 266900000,
+    "2012": 273100000,
+    "2013": 298188000,
+    "2014": 326923000,
+    "2015": 355101000,
+    "2016": 439671000,
+    "2017": 724868000,
+    "2018": 695504000,
+    "2019": 830996000,
+    "2020": 963625000,
+    "2021": 965965000,
+    "2022": 1002087000,
+    "2023": 1038393000,
+    "2024": 1025553000,
+    "2025": 1196272000,
+    "2026": 1412244000
+   },
+   "names": {
+    "2002": [
+     "COMMISSION ON HUMAN RIGHTS"
+    ],
+    "2003": [
+     "COMMISSION ON HUMAN RIGHTS"
+    ],
+    "2005": [
+     "COMMISSION ON HUMAN RIGHTS"
+    ],
+    "2007": [
+     "COMMISSION ON HUMAN RIGHTS"
+    ],
+    "2008": [
+     "COMMISSION ON HUMAN RIGHTS"
+    ],
+    "2009": [
+     "Commission on Human Rights"
+    ],
+    "2010": [
+     "Commission on Human Rights"
+    ],
+    "2011": [
+     "Commission on Human Rights"
+    ],
+    "2012": [
+     "Commission on Human Rights"
+    ],
+    "2013": [
+     "Commission on Human Rights"
+    ],
+    "2014": [
+     "COMMISSION ON HUMAN RIGHTS"
+    ],
+    "2015": [
+     "Commission on Human Rights (CHR)"
+    ],
+    "2016": [
+     "Commission on Human Rights (CHR)"
+    ],
+    "2017": [
+     "Commission on Human Rights (CHR)"
+    ],
+    "2018": [
+     "Commission on Human Rights (CHR)"
+    ],
+    "2019": [
+     "COMMISSION ON HUMAN RIGHTS"
+    ],
+    "2020": [
+     "Commission on Human Rights (CHR)"
+    ],
+    "2021": [
+     "Commission on Human Rights (CHR)"
+    ],
+    "2022": [
+     "Commission on Human Rights (CHR)"
+    ],
+    "2023": [
+     "Commission on Human Rights (CHR)"
+    ],
+    "2024": [
+     "Commission on Human Rights (CHR)"
+    ],
+    "2025": [
+     "Commission on Human Rights (CHR)"
+    ],
+    "2026": [
+     "Commission on Human Rights (CHR)"
+    ]
+   }
+  },
+  "35": {
+   "id": "35",
+   "description": "Budgetary Support to Government Corporations (BSGC)",
+   "years": {
+    "2000": null,
+    "2001": null,
+    "2002": 4906000000,
+    "2003": 2547000000,
+    "2004": null,
+    "2005": 4685670000,
+    "2006": null,
+    "2007": 5084935000,
+    "2008": 12502743000,
+    "2009": 18953136000,
+    "2010": 24283363000,
+    "2011": 8189907000,
+    "2012": 21576603000,
+    "2013": 44664500000,
+    "2014": 46255210000,
+    "2015": 62455074000,
+    "2016": 103453120000,
+    "2017": 137729623000,
+    "2018": 178739602000,
+    "2019": 187061236000,
+    "2020": 197635767000,
+    "2021": 158335597000,
+    "2022": 180513979000,
+    "2023": 193148096000,
+    "2024": 198025653000,
+    "2025": 137278174000,
+    "2026": 274696984000
+   },
+   "names": {
+    "2002": [
+     "BUDGETARY SUPPORT TO GOVERNMENT CORPORATIONS"
+    ],
+    "2003": [
+     "BUDGETARY SUPPORT TO GOVERNMENT CORPORATIONS"
+    ],
+    "2005": [
+     "BUDGETARY SUPPORT TO GOVERNMENT CORPORATIONS"
+    ],
+    "2007": [
+     "BUDGETARY SUPPORT TO GOVERNMENT CORPORATIONS"
+    ],
+    "2008": [
+     "BUDGETARY SUPPORT TO GOVERNMENT CORPORATIONS"
+    ],
+    "2009": [
+     "Budgetary Support to Government Corporations"
+    ],
+    "2010": [
+     "Budgetary Support to Government Corporations"
+    ],
+    "2011": [
+     "Budgetary Support to Government Corporations"
+    ],
+    "2012": [
+     "Budgetary Support to Government Corporations"
+    ],
+    "2013": [
+     "Budgetary Support to Government Corporations"
+    ],
+    "2014": [
+     "BUDGETARY SUPPORT TO GOVERNMENT CORPORATIONS"
+    ],
+    "2015": [
+     "Budgetary Support to Government Corporations"
+    ],
+    "2016": [
+     "Budgetary Support to Government Corporations"
+    ],
+    "2017": [
+     "Budgetary Support to Government Corporations"
+    ],
+    "2018": [
+     "Budgetary Support to Government Corporations"
+    ],
+    "2019": [
+     "BUDGETARY SUPPORT TO GOVERNMENT CORPORATIONS"
+    ],
+    "2020": [
+     "Budgetary Support to Government Corporations (BSGC)"
+    ],
+    "2021": [
+     "Budgetary Support to Government Corporations (BSGC)"
+    ],
+    "2022": [
+     "Budgetary Support to Government Corporations (BSGC)"
+    ],
+    "2023": [
+     "Budgetary Support to Government Corporations (BSGC)"
+    ],
+    "2024": [
+     "Budgetary Support to Government Corporations (BSGC)"
+    ],
+    "2025": [
+     "Budgetary Support to Government Corporations (BSGC)"
+    ],
+    "2026": [
+     "Budgetary Support to Government Corporations (BSGC)"
+    ]
+   }
+  },
+  "36": {
+   "id": "36",
+   "description": "Allocations to Local Government Units (ALGU)",
+   "years": {
+    "2000": null,
+    "2001": null,
+    "2002": 139378671000,
+    "2003": 144302373000,
+    "2004": null,
+    "2005": 155866558000,
+    "2006": null,
+    "2007": 13065368000,
+    "2008": 21007905000,
+    "2009": 26019074000,
+    "2010": 31686615000,
+    "2011": 13057391000,
+    "2012": 18303490000,
+    "2013": 17529452000,
+    "2014": 19588843000,
+    "2015": 2188290000,
+    "2016": 57203886000,
+    "2017": 73156601000,
+    "2018": 3553935000,
+    "2019": 63721086000,
+    "2020": 4783236000,
+    "2021": 4838161000,
+    "2022": 5677486000,
+    "2023": 5288226000,
+    "2024": 5584841000,
+    "2025": 8857537000,
+    "2026": 6783744000
+   },
+   "names": {
+    "2002": [
+     "ALLOCATIONS TO LOCAL GOVERNMENT UNITS"
+    ],
+    "2003": [
+     "ALLOCATIONS TO LOCAL GOVERNMENT UNITS"
+    ],
+    "2005": [
+     "ALLOCATIONS TO LOCAL GOVERNMENT UNITS"
+    ],
+    "2007": [
+     "ALLOCATIONS TO LOCAL GOVERNMENT UNITS"
+    ],
+    "2008": [
+     "ALLOCATIONS TO LOCAL GOVERNMENT UNITS"
+    ],
+    "2009": [
+     "Allocations to Local Government Units"
+    ],
+    "2010": [
+     "Allocations to Local Government Units"
+    ],
+    "2011": [
+     "Allocations to Local Government Units"
+    ],
+    "2012": [
+     "Allocations to Local Government Units"
+    ],
+    "2013": [
+     "Allocations to Local Government Units"
+    ],
+    "2014": [
+     "ALLOCATIONS TO LOCAL GOVERNMENT UNITS"
+    ],
+    "2015": [
+     "Allocations to Local Government Units"
+    ],
+    "2016": [
+     "Allocations to Local Government Units"
+    ],
+    "2017": [
+     "Allocations to Local Government Units"
+    ],
+    "2018": [
+     "Allocations to Local Government Units"
+    ],
+    "2019": [
+     "ALLOCATIONS TO LOCAL GOVERNMENT UNITS"
+    ],
+    "2020": [
+     "Allocations to Local Government Units (ALGU)"
+    ],
+    "2021": [
+     "Allocations to Local Government Units (ALGU)"
+    ],
+    "2022": [
+     "Allocations to Local Government Units (ALGU)"
+    ],
+    "2023": [
+     "Allocations to Local Government Units (ALGU)"
+    ],
+    "2024": [
+     "Allocations to Local Government Units (ALGU)"
+    ],
+    "2025": [
+     "Allocations to Local Government Units (ALGU)"
+    ],
+    "2026": [
+     "Allocations to Local Government Units (ALGU)"
+    ]
+   }
+  },
+  "37": {
+   "id": "37",
+   "description": "Department of Information and Communications Technology (DICT)",
+   "years": {
+    "2000": null,
+    "2001": null,
+    "2002": null,
+    "2003": null,
+    "2004": null,
+    "2005": null,
+    "2006": null,
+    "2007": null,
+    "2008": null,
+    "2009": null,
+    "2010": null,
+    "2011": null,
+    "2012": null,
+    "2013": null,
+    "2014": null,
+    "2015": null,
+    "2016": null,
+    "2017": 3533400000,
+    "2018": 5372343000,
+    "2019": 7073207000,
+    "2020": 11344458000,
+    "2021": 12139062000,
+    "2022": 10203868000,
+    "2023": 10879889000,
+    "2024": 9515115000,
+    "2025": 15097761000,
+    "2026": 18217677000
+   },
+   "names": {
+    "2017": [
+     "Department of Information and Communications Technology"
+    ],
+    "2018": [
+     "Department of Information and Communications Technology"
+    ],
+    "2019": [
+     "DEPARTMENT OF INFORMATION AND COMMUNICATIONS TECHNOLOGY"
+    ],
+    "2020": [
+     "Department of Information and Communications Technology (DICT)"
+    ],
+    "2021": [
+     "Department of Information and Communications Technology (DICT)"
+    ],
+    "2022": [
+     "Department of Information and Communications Technology (DICT)"
+    ],
+    "2023": [
+     "Department of Information and Communications Technology (DICT)"
+    ],
+    "2024": [
+     "Department of Information and Communications Technology (DICT)"
+    ],
+    "2025": [
+     "Department of Information and Communications Technology (DICT)"
+    ],
+    "2026": [
+     "Department of Information and Communications Technology (DICT)"
+    ]
+   }
+  },
+  "38": {
+   "id": "38",
+   "description": "Department of Transportation (DOTr)",
+   "years": {
+    "2000": 10957053000,
+    "2001": null,
+    "2002": 11990099000,
+    "2003": 7790960000,
+    "2004": null,
+    "2005": 7381558000,
+    "2006": null,
+    "2007": 16932519000,
+    "2008": 20818581000,
+    "2009": 23793943000,
+    "2010": 16577036000,
+    "2011": 31185088000,
+    "2012": 33242378000,
+    "2013": 34185121000,
+    "2014": 45461306000,
+    "2015": 52874342000,
+    "2016": 42680486000,
+    "2017": 53346526000,
+    "2018": 66339817000,
+    "2019": 67669297000,
+    "2020": 100645703000,
+    "2021": 87897530000,
+    "2022": 75827546000,
+    "2023": 105955609000,
+    "2024": 73892056000,
+    "2025": 87998098000,
+    "2026": 137846388000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF TRANSPORTATION AND COMMUNICATIONS"
+    ],
+    "2002": [
+     "DEPARTMENT OF TRANSPORTATION AND COMMUNICATIONS"
+    ],
+    "2003": [
+     "DEPARTMENT OF TRANSPORTATION AND COMMUNICATIONS"
+    ],
+    "2005": [
+     "DEPARTMENT OF TRANSPORTATION AND COMMUNICATIONS"
+    ],
+    "2007": [
+     "DEPARTMENT OF TRANSPORTATION AND COMMUNICATIONS"
+    ],
+    "2008": [
+     "DEPARTMENT OF TRANSPORTATION AND COMMUNICATIONS"
+    ],
+    "2009": [
+     "Department of Transportation and Communications"
+    ],
+    "2010": [
+     "Department of Transportation and Communications"
+    ],
+    "2011": [
+     "Department of Transportation and Communications"
+    ],
+    "2012": [
+     "Department of Transportation and Communications"
+    ],
+    "2013": [
+     "Department of Transportation and Communications"
+    ],
+    "2014": [
+     "DEPARTMENT OF TRANSPORTATION AND COMMUNICATIONS"
+    ],
+    "2015": [
+     "Department of Transportation and Communications (DOTC)"
+    ],
+    "2016": [
+     "Department of Transportation and Communications (DOTC)"
+    ],
+    "2017": [
+     "Department of Transportation"
+    ],
+    "2018": [
+     "Department of Transportation"
+    ],
+    "2019": [
+     "DEPARTMENT OF TRANSPORTATION"
+    ],
+    "2020": [
+     "Department of Transportation (DOTr)"
+    ],
+    "2021": [
+     "Department of Transportation (DOTr)"
+    ],
+    "2022": [
+     "Department of Transportation (DOTr)"
+    ],
+    "2023": [
+     "Department of Transportation (DOTr)"
+    ],
+    "2024": [
+     "Department of Transportation (DOTr)"
+    ],
+    "2025": [
+     "Department of Transportation (DOTr)"
+    ],
+    "2026": [
+     "Department of Transportation (DOTr)"
+    ]
+   }
+  },
+  "39": {
+   "id": "39",
+   "description": "Department of Human Settlements and Urban Development (DHSUD)",
+   "years": {
+    "2000": null,
+    "2001": null,
+    "2002": null,
+    "2003": null,
+    "2004": null,
+    "2005": null,
+    "2006": null,
+    "2007": null,
+    "2008": null,
+    "2009": null,
+    "2010": null,
+    "2011": null,
+    "2012": null,
+    "2013": null,
+    "2014": null,
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": 893061000,
+    "2021": 682601000,
+    "2022": 986257000,
+    "2023": 1578495000,
+    "2024": 3393659000,
+    "2025": 3749046000,
+    "2026": 2015168000
+   },
+   "names": {
+    "2020": [
+     "Department of Human Settlements and Urban Development (DHSUD)"
+    ],
+    "2021": [
+     "Department of Human Settlements and Urban Development (DHSUD)"
+    ],
+    "2022": [
+     "Department of Human Settlements and Urban Development (DHSUD)"
+    ],
+    "2023": [
+     "Department of Human Settlements and Urban Development (DHSUD)"
+    ],
+    "2024": [
+     "Department of Human Settlements and Urban Development (DHSUD)"
+    ],
+    "2025": [
+     "Department of Human Settlements and Urban Development (DHSUD)"
+    ],
+    "2026": [
+     "Department of Human Settlements and Urban Development (DHSUD)"
+    ]
+   }
+  },
+  "40": {
+   "id": "40",
+   "description": "Department of Migrant Workers (DMW)",
+   "years": {
+    "2000": null,
+    "2001": null,
+    "2002": null,
+    "2003": null,
+    "2004": null,
+    "2005": null,
+    "2006": null,
+    "2007": null,
+    "2008": null,
+    "2009": null,
+    "2010": null,
+    "2011": null,
+    "2012": null,
+    "2013": null,
+    "2014": null,
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": 16125272000,
+    "2024": 10128938000,
+    "2025": 8749359000,
+    "2026": 11745227000
+   },
+   "names": {
+    "2023": [
+     "Department of Migrant Workers (DMW)"
+    ],
+    "2024": [
+     "Department of Migrant Workers (DMW)"
+    ],
+    "2025": [
+     "Department of Migrant Workers (DMW)"
+    ],
+    "2026": [
+     "Department of Migrant Workers (DMW)"
+    ]
+   }
+  },
+  "01": {
+   "id": "01",
+   "description": "Congress of the Philippines (CONGRESS)",
+   "years": {
+    "2000": 3702702000,
+    "2001": null,
+    "2002": 4198458000,
+    "2003": 4537879000,
+    "2004": null,
+    "2005": 4513538000,
+    "2006": null,
+    "2007": 5453328000,
+    "2008": 6042952000,
+    "2009": 7369290000,
+    "2010": 8830009000,
+    "2011": 7506338000,
+    "2012": 9370140000,
+    "2013": 10414394000,
+    "2014": 10742423000,
+    "2015": 12658419000,
+    "2016": 13558427000,
+    "2017": 14975626000,
+    "2018": 18210897000,
+    "2019": 20313706000,
+    "2020": 27322701000,
+    "2021": 29057756000,
+    "2022": 31247889000,
+    "2023": 39810385000,
+    "2024": 44096151000,
+    "2025": 50816373000,
+    "2026": 39430270000
+   },
+   "names": {
+    "2000": [
+     "CONGRESS OF THE PHILIPPINES"
+    ],
+    "2002": [
+     "CONGRESS OF THE PHILIPPINES"
+    ],
+    "2003": [
+     "CONGRESS OF THE PHILIPPINES"
+    ],
+    "2005": [
+     "CONGRESS OF THE PHILIPPINES"
+    ],
+    "2007": [
+     "CONGRESS OF THE PHILIPPINES"
+    ],
+    "2008": [
+     "CONGRESS OF THE PHILIPPINES"
+    ],
+    "2009": [
+     "Congress of the Philippines"
+    ],
+    "2010": [
+     "Congress of the Philippines"
+    ],
+    "2011": [
+     "Congress of the Philippines"
+    ],
+    "2012": [
+     "Congress of the Philippines"
+    ],
+    "2013": [
+     "Congress of the Philippines"
+    ],
+    "2014": [
+     "CONGRESS OF THE PHILIPPINES"
+    ],
+    "2015": [
+     "Congress of the Philippines"
+    ],
+    "2016": [
+     "Congress of the Philippines"
+    ],
+    "2017": [
+     "Congress of the Philippines"
+    ],
+    "2018": [
+     "Congress of the Philippines"
+    ],
+    "2019": [
+     "CONGRESS OF THE PHILIPPINES"
+    ],
+    "2020": [
+     "Congress of the Philippines (CONGRESS)"
+    ],
+    "2021": [
+     "Congress of the Philippines (CONGRESS)"
+    ],
+    "2022": [
+     "Congress of the Philippines (CONGRESS)"
+    ],
+    "2023": [
+     "Congress of the Philippines (CONGRESS)"
+    ],
+    "2024": [
+     "Congress of the Philippines (CONGRESS)"
+    ],
+    "2025": [
+     "Congress of the Philippines (CONGRESS)"
+    ],
+    "2026": [
+     "Congress of the Philippines (CONGRESS)"
+    ]
+   }
+  },
+  "02": {
+   "id": "02",
+   "description": "Office of the President (OP)",
+   "years": {
+    "2000": 2591304000,
+    "2001": null,
+    "2002": 3151819000,
+    "2003": 2579445000,
+    "2004": null,
+    "2005": 3404987000,
+    "2006": null,
+    "2007": 3796916000,
+    "2008": 5204928000,
+    "2009": 4218330000,
+    "2010": 4259376000,
+    "2011": 4075507000,
+    "2012": 2595422000,
+    "2013": 2700651000,
+    "2014": 2790665000,
+    "2015": 2567637000,
+    "2016": 2825998000,
+    "2017": 20170858000,
+    "2018": 6031010000,
+    "2019": 6773939000,
+    "2020": 8250182000,
+    "2021": 8238691000,
+    "2022": 8235511000,
+    "2023": 9091722000,
+    "2024": 10707927000,
+    "2025": 15906201000,
+    "2026": 28104653000
+   },
+   "names": {
+    "2000": [
+     "OFFICE OF THE PRESIDENT"
+    ],
+    "2002": [
+     "OFFICE OF THE PRESIDENT"
+    ],
+    "2003": [
+     "OFFICE OF THE PRESIDENT"
+    ],
+    "2005": [
+     "OFFICE OF THE PRESIDENT"
+    ],
+    "2007": [
+     "OFFICE OF THE PRESIDENT"
+    ],
+    "2008": [
+     "OFFICE OF THE PRESIDENT"
+    ],
+    "2009": [
+     "Office of the President"
+    ],
+    "2010": [
+     "Office of the President"
+    ],
+    "2011": [
+     "Office of the President"
+    ],
+    "2012": [
+     "Office of the President"
+    ],
+    "2013": [
+     "Office of the President"
+    ],
+    "2014": [
+     "OFFICE OF THE PRESIDENT"
+    ],
+    "2015": [
+     "Office of the President (OP)"
+    ],
+    "2016": [
+     "Office of the President (OP)"
+    ],
+    "2017": [
+     "Office of the President (OP)"
+    ],
+    "2018": [
+     "Office of the President (OP)"
+    ],
+    "2019": [
+     "OFFICE OF THE PRESIDENT"
+    ],
+    "2020": [
+     "Office of the President (OP)"
+    ],
+    "2021": [
+     "Office of the President (OP)"
+    ],
+    "2022": [
+     "Office of the President (OP)"
+    ],
+    "2023": [
+     "Office of the President (OP)"
+    ],
+    "2024": [
+     "Office of the President (OP)"
+    ],
+    "2025": [
+     "Office of the President (OP)"
+    ],
+    "2026": [
+     "Office of the President (OP)"
+    ]
+   }
+  },
+  "03": {
+   "id": "03",
+   "description": "Office of the Vice-President (OVP)",
+   "years": {
+    "2000": 85788000,
+    "2001": null,
+    "2002": 78421000,
+    "2003": 78642000,
+    "2004": null,
+    "2005": 82264000,
+    "2006": null,
+    "2007": 128321000,
+    "2008": 176941000,
+    "2009": 180455000,
+    "2010": 185022000,
+    "2011": 177107000,
+    "2012": 401786000,
+    "2013": 416575000,
+    "2014": 217296000,
+    "2015": 222632000,
+    "2016": 500000000,
+    "2017": 428618000,
+    "2018": 543946000,
+    "2019": 663381000,
+    "2020": 708019000,
+    "2021": 908791000,
+    "2022": 713408000,
+    "2023": 2356614000,
+    "2024": 1885462000,
+    "2025": 744146000,
+    "2026": 902895000
+   },
+   "names": {
+    "2000": [
+     "OFFICE OF THE VICE-PRESIDENT"
+    ],
+    "2002": [
+     "OFFICE OF THE VICE-PRESIDENT"
+    ],
+    "2003": [
+     "OFFICE OF THE VICE-PRESIDENT"
+    ],
+    "2005": [
+     "OFFICE OF THE VICE-PRESIDENT"
+    ],
+    "2007": [
+     "OFFICE OF THE VICE-PRESIDENT"
+    ],
+    "2008": [
+     "OFFICE OF THE VICE-PRESIDENT"
+    ],
+    "2009": [
+     "Office of the Vice-President"
+    ],
+    "2010": [
+     "Office of the Vice-President"
+    ],
+    "2011": [
+     "Office of the Vice-President"
+    ],
+    "2012": [
+     "Office of the Vice-President"
+    ],
+    "2013": [
+     "Office of the Vice-President"
+    ],
+    "2014": [
+     "OFFICE OF THE VICE-PRESIDENT"
+    ],
+    "2015": [
+     "Office of the Vice-President (OVP)"
+    ],
+    "2016": [
+     "Office of the Vice-President (OVP)"
+    ],
+    "2017": [
+     "Office of the Vice-President (OVP)"
+    ],
+    "2018": [
+     "Office of the Vice-President (OVP)"
+    ],
+    "2019": [
+     "OFFICE OF THE VICE-PRESIDENT"
+    ],
+    "2020": [
+     "Office of the Vice-President (OVP)"
+    ],
+    "2021": [
+     "Office of the Vice-President (OVP)"
+    ],
+    "2022": [
+     "Office of the Vice-President (OVP)"
+    ],
+    "2023": [
+     "Office of the Vice-President (OVP)"
+    ],
+    "2024": [
+     "Office of the Vice-President (OVP)"
+    ],
+    "2025": [
+     "Office of the Vice-President (OVP)"
+    ],
+    "2026": [
+     "Office of the Vice-President (OVP)"
+    ]
+   }
+  },
+  "04": {
+   "id": "04",
+   "description": "Automatic Appropriations",
+   "years": {
+    "2000": null,
+    "2001": null,
+    "2002": 204267000000,
+    "2003": null,
+    "2004": null,
+    "2005": null,
+    "2006": null,
+    "2007": 502122599000,
+    "2008": 210730203000,
+    "2009": 320351441000,
+    "2010": 355107546000,
+    "2011": 711520728000,
+    "2012": 723628575000,
+    "2013": 755219215000,
+    "2014": 796029175000,
+    "2015": 866231428000,
+    "2016": 930695404000,
+    "2017": 918013048000,
+    "2018": 980812450000,
+    "2019": 1071536796000,
+    "2020": 1188019322000,
+    "2021": 1341906582000,
+    "2022": 1581789885000,
+    "2023": 1510544429000,
+    "2024": 1655559424000,
+    "2025": 2009257347000,
+    "2026": 2277692070000
+   },
+   "names": {
+    "2002": [
+     "Debt Service - Interest Payment"
+    ],
+    "2007": [
+     "DEBT SERVICE - INTEREST PAYMENT",
+     "INTERNAL REVENUE ALLOTMENT"
+    ],
+    "2008": [
+     "INTERNAL REVENUE ALLOTMENT"
+    ],
+    "2009": [
+     "Allocations to Local Government Units",
+     "Tax Expenditures Fund",
+     "Budgetary Support to Government Corporations",
+     "Department of Education",
+     "Department of Public Works and Highways",
+     "Department of Energy",
+     "Other Executive Offices",
+     "State Universities and Colleges",
+     "Department of Finance",
+     "Agriculture and Fisheries Modernization Program",
+     "Department of Transportation and Communications",
+     "Department of Justice",
+     "The Judiciary",
+     "Department of Health",
+     "Autonomous Region in Muslim Mindanao",
+     "Department of Environment and Natural Resources",
+     "Commission on Audit",
+     "Department of Agrarian Reform",
+     "Department of the Interior and Local Government",
+     "Department of Agriculture",
+     "Department of Labor and Employment",
+     "Congress of the Philippines",
+     "Department of National Defense",
+     "Commission on Elections",
+     "Department of Science and Technology",
+     "Office of the President",
+     "National Economic and Development Authority",
+     "Department of Trade and Industry",
+     "Office of the Ombudsman",
+     "Department of Social Welfare and Development",
+     "Department of Foreign Affairs",
+     "Office of the Press Secretary",
+     "Civil Service Commission",
+     "Department of Budget and Management",
+     "Department of Tourism",
+     "Commission on Human Rights",
+     "Office of the Vice-President"
+    ],
+    "2010": [
+     "Allocations to Local Government Units",
+     "Tax Expenditures Fund",
+     "Budgetary Support to Government Corporations",
+     "Department of Education",
+     "Department of Public Works and Highways",
+     "Department of Energy",
+     "Department of Agriculture",
+     "Other Executive Offices",
+     "State Universities and Colleges",
+     "Department of Finance",
+     "Department of the Interior and Local Government",
+     "The Judiciary",
+     "Department of Environment and Natural Resources",
+     "Department of Health",
+     "Department of Transportation and Communications",
+     "Autonomous Region in Muslim Mindanao",
+     "Department of Justice",
+     "Commission on Audit",
+     "Department of Agrarian Reform",
+     "Congress of the Philippines",
+     "Department of Labor and Employment",
+     "Department of National Defense",
+     "Commission on Elections",
+     "Office of the President",
+     "Department of Science and Technology",
+     "National Economic and Development Authority",
+     "Department of Trade and Industry",
+     "Office of the Ombudsman",
+     "Department of Social Welfare and Development",
+     "Department of Foreign Affairs",
+     "Office of the Press Secretary",
+     "Civil Service Commission",
+     "Department of Budget and Management",
+     "Department of Tourism",
+     "Commission on Human Rights",
+     "Office of the Vice-President"
+    ],
+    "2011": [
+     "Debt Service Fund-Interest Payment",
+     "Allocations to Local Government Units",
+     "Budgetary Support to Government Corporations",
+     "Tax Expenditures Fund",
+     "Department of Education",
+     "Department of Public Works and Highways",
+     "State Universities and Colleges",
+     "Department of Finance",
+     "Other Executive Offices",
+     "Department of the Interior and Local Government",
+     "Department of Transportation and Communications",
+     "Department of Environment and Natural Resources",
+     "Department of Health",
+     "The Judiciary",
+     "Autonomous Region in Muslim Mindanao",
+     "Department of Justice",
+     "Department of Agriculture",
+     "Department of Energy",
+     "Commission on Audit",
+     "Department of Agrarian Reform",
+     "Congress of the Philippines",
+     "Department of Labor and Employment",
+     "Department of National Defense",
+     "Commission on Elections",
+     "Office of the President",
+     "Department of Science and Technology",
+     "National Economic and Development Authority",
+     "Office of the Ombudsman",
+     "Department of Trade and Industry",
+     "Department of Foreign Affairs",
+     "Department of Social Welfare and Development",
+     "Civil Service Commission",
+     "Presidential Communications Operations Office",
+     "Department of Budget and Management",
+     "Department of Tourism",
+     "Commission on Human Rights",
+     "Office of the Vice-President"
+    ],
+    "2012": [
+     "Debt Service Fund-Interest Payment",
+     "Allocations to Local Government Units",
+     "Tax Expenditures Fund",
+     "Budgetary Support to Government Corporations",
+     "Department of Public Works and Highways",
+     "Department of Education",
+     "Department of Finance",
+     "Department of Energy",
+     "State Universities and Colleges",
+     "Other Executive Offices",
+     "Department of Transportation and Communications",
+     "Department of the Interior and Local Government",
+     "Department of Justice",
+     "Autonomous Region in Muslim Mindanao",
+     "Department of Health",
+     "The Judiciary",
+     "Department of Environment and Natural Resources",
+     "Commission on Audit",
+     "Department of Agrarian Reform",
+     "Department of Agriculture",
+     "Department of Labor and Employment",
+     "Congress of the Philippines",
+     "Department of Science and Technology",
+     "Department of Trade and Industry",
+     "Department of National Defense",
+     "Commission on Elections",
+     "National Economic and Development Authority",
+     "Department of Foreign Affairs",
+     "Department of Social Welfare and Development",
+     "Presidential Communications Operations Office",
+     "Office of the Ombudsman",
+     "Civil Service Commission",
+     "Department of Budget and Management",
+     "Office of the President",
+     "Department of Tourism",
+     "Commission on Human Rights",
+     "Office of the Vice-President"
+    ],
+    "2013": [
+     "Debt Service Fund-Interest Payment",
+     "Allocations to Local Government Units",
+     "Tax Expenditures Fund",
+     "Budgetary Support to Government Corporations",
+     "Department of Finance",
+     "Department of Education",
+     "Department of Public Works and Highways",
+     "State Universities and Colleges",
+     "Department of Transportation and Communications",
+     "Other Executive Offices",
+     "Department of the Interior and Local Government",
+     "Department of Energy",
+     "Autonomous Region in Muslim Mindanao",
+     "Department of Health",
+     "The Judiciary",
+     "Department of Justice",
+     "Department of Agriculture",
+     "Department of Environment and Natural Resources",
+     "Commission on Audit",
+     "Department of Agrarian Reform",
+     "Congress of the Philippines",
+     "Department of Labor and Employment",
+     "Department of Trade and Industry",
+     "Department of National Defense",
+     "Department of Science and Technology",
+     "Commission on Elections",
+     "National Economic and Development Authority",
+     "Department of Foreign Affairs",
+     "Department of Social Welfare and Development",
+     "Office of the Ombudsman",
+     "Presidential Communications Operations Office",
+     "Civil Service Commission",
+     "Department of Budget and Management",
+     "Office of the President",
+     "Department of Tourism",
+     "Commission on Human Rights",
+     "Office of the Vice-President"
+    ],
+    "2014": [
+     "AUTOMATIC APPROPRIATIONS"
+    ],
+    "2015": [
+     "Automatic Appropriations",
+     "Department of Education (DepEd)",
+     "Department of Public Works and Highways (DPWH)",
+     "State Universities and Colleges (SUCs)",
+     "Other Executive Offices",
+     "Department of Transportation and Communications (DOTC)",
+     "Department of Finance (DOF)",
+     "Budgetary Support to Government Corporations",
+     "Department of the Interior and Local Government (DILG)",
+     "Department of Energy (DOE)",
+     "Autonomous Region in Muslim Mindanao (ARMM)",
+     "Department of Health (DOH)",
+     "The Judiciary",
+     "Department of Justice (DOJ)",
+     "Commission on Audit (COA)",
+     "Department of Agriculture (DA)",
+     "Department of Labor and Employment (DOLE)",
+     "Department of Environment and Natural Resources (DENR)",
+     "Department of Agrarian Reform (DAR)",
+     "Congress of the Philippines",
+     "Department of Science and Technology (DOST)",
+     "Department of National Defense (DND)",
+     "Commission on Elections (COMELEC)",
+     "National Economic and Development Authority (NEDA)",
+     "Department of Trade and Industry (DTI)",
+     "Department of Foreign Affairs (DFA)",
+     "Department of Social Welfare and Development (DSWD)",
+     "Civil Service Commission (CSC)",
+     "Office of the Ombudsman",
+     "Presidential Communications Operations Office (PCOO)",
+     "Department of Budget and Management (DBM)",
+     "Office of the President (OP)",
+     "Department of Tourism (DOT)",
+     "Commission on Human Rights (CHR)",
+     "Office of the Vice-President (OVP)",
+     "Allocations to Local Government Units"
+    ],
+    "2016": [
+     "Automatic Appropriations"
+    ],
+    "2017": [
+     "AUTOMATIC APPROPRIATIONS"
+    ],
+    "2018": [
+     "Automatic Appropriations",
+     "Department of Education (DepEd)",
+     "Department of Public Works and Highways (DPWH)",
+     "State Universities and Colleges (SUCs)",
+     "Other Executive Offices",
+     "Department of Health (DOH)",
+     "Department of Agriculture (DA)",
+     "Budgetary Support to Government Corporations",
+     "Department of Transportation",
+     "Department of Finance (DOF)",
+     "Department of the Interior and Local Government (DILG)",
+     "Department of Energy (DOE)",
+     "Department of Justice (DOJ)",
+     "Autonomous Region in Muslim Mindanao (ARMM)",
+     "The Judiciary",
+     "Commission on Audit (COA)",
+     "Department of Environment and Natural Resources (DENR)",
+     "Congress of the Philippines",
+     "Department of Labor and Employment (DOLE)",
+     "Department of Agrarian Reform (DAR)",
+     "Department of National Defense (DND)",
+     "Commission on Elections (COMELEC)",
+     "Department of Science and Technology (DOST)",
+     "National Economic and Development Authority (NEDA)",
+     "Department of Trade and Industry (DTI)",
+     "Department of Foreign Affairs (DFA)",
+     "Department of Social Welfare and Development (DSWD)",
+     "Civil Service Commission (CSC)",
+     "Office of the Ombudsman",
+     "Department of Information and Communications Technology",
+     "Presidential Communications Operations Office (PCOO)",
+     "Department of Budget and Management (DBM)",
+     "Office of the President (OP)",
+     "Department of Tourism (DOT)",
+     "Commission on Human Rights (CHR)",
+     "Office of the Vice-President (OVP)",
+     "Allocations to Local Government Units",
+     "Joint Legislative-Executive Councils"
+    ],
+    "2019": [
+     "Automatic Appropriations"
+    ],
+    "2020": [
+     "Automatic Appropriations"
+    ],
+    "2021": [
+     "Automatic Appropriations"
+    ],
+    "2022": [
+     "Automatic Appropriations"
+    ],
+    "2023": [
+     "Automatic Appropriations"
+    ],
+    "2024": [
+     "Automatic Appropriations"
+    ],
+    "2025": [
+     "Automatic Appropriations"
+    ],
+    "2026": [
+     "Automatic Appropriations"
+    ]
+   }
+  },
+  "05": {
+   "id": "05",
+   "description": "Department of Agriculture (DA)",
+   "years": {
+    "2000": 3167130000,
+    "2001": null,
+    "2002": 4194053000,
+    "2003": 2887404000,
+    "2004": null,
+    "2005": 2916015000,
+    "2006": null,
+    "2007": 3111308000,
+    "2008": 3198643000,
+    "2009": 3615228000,
+    "2010": 39241610000,
+    "2011": 37257973000,
+    "2012": 52932023000,
+    "2013": 64474099000,
+    "2014": 68596751000,
+    "2015": 48697540000,
+    "2016": 48447476000,
+    "2017": 45222425000,
+    "2018": 53336259000,
+    "2019": 47293174000,
+    "2020": 64676405000,
+    "2021": 71039875000,
+    "2022": 71012278000,
+    "2023": 101210953000,
+    "2024": 114277479000,
+    "2025": 125442603000,
+    "2026": 186513434000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF AGRICULTURE"
+    ],
+    "2002": [
+     "DEPARTMENT OF AGRICULTURE"
+    ],
+    "2003": [
+     "DEPARTMENT OF AGRICULTURE"
+    ],
+    "2005": [
+     "DEPARTMENT OF AGRICULTURE"
+    ],
+    "2007": [
+     "DEPARTMENT OF AGRICULTURE"
+    ],
+    "2008": [
+     "DEPARTMENT OF AGRICULTURE"
+    ],
+    "2009": [
+     "Department of Agriculture"
+    ],
+    "2010": [
+     "Department of Agriculture"
+    ],
+    "2011": [
+     "Department of Agriculture"
+    ],
+    "2012": [
+     "Department of Agriculture"
+    ],
+    "2013": [
+     "Department of Agriculture"
+    ],
+    "2014": [
+     "DEPARTMENT OF AGRICULTURE"
+    ],
+    "2015": [
+     "Department of Agriculture (DA)"
+    ],
+    "2016": [
+     "Department of Agriculture (DA)"
+    ],
+    "2017": [
+     "DEPARTMENT OF AGRICULTURE (DA)."
+    ],
+    "2018": [
+     "Department of Agriculture (DA)"
+    ],
+    "2019": [
+     "DEPARTMENT OF AGRICULTURE"
+    ],
+    "2020": [
+     "Department of Agriculture (DA)"
+    ],
+    "2021": [
+     "Department of Agriculture (DA)"
+    ],
+    "2022": [
+     "Department of Agriculture (DA)"
+    ],
+    "2023": [
+     "Department of Agriculture (DA)"
+    ],
+    "2024": [
+     "Department of Agriculture (DA)"
+    ],
+    "2025": [
+     "Department of Agriculture (DA)"
+    ],
+    "2026": [
+     "Department of Agriculture (DA)"
+    ]
+   }
+  },
+  "06": {
+   "id": "06",
+   "description": "Department of Budget and Management (DBM)",
+   "years": {
+    "2000": 450057000,
+    "2001": null,
+    "2002": 412575000,
+    "2003": 362439000,
+    "2004": null,
+    "2005": 393783000,
+    "2006": null,
+    "2007": 699001000,
+    "2008": 826612000,
+    "2009": 821622000,
+    "2010": 933024000,
+    "2011": 753279000,
+    "2012": 836777000,
+    "2013": 962009000,
+    "2014": 997494000,
+    "2015": 1418771000,
+    "2016": 1385609000,
+    "2017": 1430019000,
+    "2018": 2135132000,
+    "2019": 3577627000,
+    "2020": 2331352000,
+    "2021": 1908137000,
+    "2022": 2118512000,
+    "2023": 1816877000,
+    "2024": 2585673000,
+    "2025": 3191835000,
+    "2026": 3569134000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF BUDGET AND MANAGEMENT"
+    ],
+    "2002": [
+     "DEPARTMENT OF BUDGET AND MANAGEMENT"
+    ],
+    "2003": [
+     "DEPARTMENT OF BUDGET AND MANAGEMENT"
+    ],
+    "2005": [
+     "DEPARTMENT OF BUDGET AND MANAGEMENT"
+    ],
+    "2007": [
+     "DEPARTMENT OF BUDGET AND MANAGEMENT"
+    ],
+    "2008": [
+     "DEPARTMENT OF BUDGET AND MANAGEMENT"
+    ],
+    "2009": [
+     "Department of Budget and Management"
+    ],
+    "2010": [
+     "Department of Budget and Management"
+    ],
+    "2011": [
+     "Department of Budget and Management"
+    ],
+    "2012": [
+     "Department of Budget and Management"
+    ],
+    "2013": [
+     "Department of Budget and Management"
+    ],
+    "2014": [
+     "DEPARTMENT OF BUDGET AND MANAGEMENT"
+    ],
+    "2015": [
+     "Department of Budget and Management (DBM)"
+    ],
+    "2016": [
+     "Department of Budget and Management (DBM)"
+    ],
+    "2017": [
+     "Department of Budget and Management (DBM)"
+    ],
+    "2018": [
+     "Department of Budget and Management (DBM)"
+    ],
+    "2019": [
+     "DEPARTMENT OF BUDGET AND MANAGEMENT"
+    ],
+    "2020": [
+     "Department of Budget and Management (DBM)"
+    ],
+    "2021": [
+     "Department of Budget and Management (DBM)"
+    ],
+    "2022": [
+     "Department of Budget and Management (DBM)"
+    ],
+    "2023": [
+     "Department of Budget and Management (DBM)"
+    ],
+    "2024": [
+     "Department of Budget and Management (DBM)"
+    ],
+    "2025": [
+     "Department of Budget and Management (DBM)"
+    ],
+    "2026": [
+     "Department of Budget and Management (DBM)"
+    ]
+   }
+  },
+  "07": {
+   "id": "07",
+   "description": "Department of Education (DepEd)",
+   "years": {
+    "2000": 82454422000,
+    "2001": null,
+    "2002": 95290938000,
+    "2003": 95447461000,
+    "2004": null,
+    "2005": 102629586000,
+    "2006": null,
+    "2007": 126862859000,
+    "2008": 138243515000,
+    "2009": 158210142000,
+    "2010": 161405905000,
+    "2011": 192312856000,
+    "2012": 201821472000,
+    "2013": 232595221000,
+    "2014": 281774247000,
+    "2015": 321059493000,
+    "2016": 411905257000,
+    "2017": 544109087000,
+    "2018": 553312832000,
+    "2019": 501115892000,
+    "2020": 554206444000,
+    "2021": 595069421000,
+    "2022": 633323678000,
+    "2023": 721794529000,
+    "2024": 762095206000,
+    "2025": 782171034000,
+    "2026": 1015309677000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF EDUCATION, CULTURE AND SPORTS"
+    ],
+    "2002": [
+     "DEPARTMENT OF EDUCATION"
+    ],
+    "2003": [
+     "DEPARTMENT OF EDUCATION"
+    ],
+    "2005": [
+     "DEPARTMENT OF EDUCATION"
+    ],
+    "2007": [
+     "DEPARTMENT OF EDUCATION"
+    ],
+    "2008": [
+     "DEPARTMENT OF EDUCATION"
+    ],
+    "2009": [
+     "Department of Education"
+    ],
+    "2010": [
+     "Department of Education"
+    ],
+    "2011": [
+     "Department of Education"
+    ],
+    "2012": [
+     "Department of Education"
+    ],
+    "2013": [
+     "Department of Education"
+    ],
+    "2014": [
+     "DEPARTMENT OF EDUCATION"
+    ],
+    "2015": [
+     "Department of Education (DepEd)"
+    ],
+    "2016": [
+     "Department of Education (DepEd)"
+    ],
+    "2017": [
+     "DEPARTMENT OF EDUCATION (DEPED)."
+    ],
+    "2018": [
+     "Department of Education (DepEd)"
+    ],
+    "2019": [
+     "DEPARTMENT OF EDUCATION"
+    ],
+    "2020": [
+     "Department of Education (DepEd)"
+    ],
+    "2021": [
+     "Department of Education (DepEd)"
+    ],
+    "2022": [
+     "Department of Education (DepEd)"
+    ],
+    "2023": [
+     "Department of Education (DepEd)"
+    ],
+    "2024": [
+     "Department of Education (DepEd)"
+    ],
+    "2025": [
+     "Department of Education (DepEd)"
+    ],
+    "2026": [
+     "Department of Education (DepEd)"
+    ]
+   }
+  },
+  "08": {
+   "id": "08",
+   "description": "State Universities and Colleges (SUCs)",
+   "years": {
+    "2000": 4943142000,
+    "2001": null,
+    "2002": 5644900000,
+    "2003": 5625448000,
+    "2004": null,
+    "2005": 15712283000,
+    "2006": null,
+    "2007": 17371355000,
+    "2008": 19638337000,
+    "2009": 22829078000,
+    "2010": 22402271000,
+    "2011": 21717421000,
+    "2012": 22097645000,
+    "2013": 32770703000,
+    "2014": 35934625000,
+    "2015": 42279507000,
+    "2016": 47414727000,
+    "2017": 58718377000,
+    "2018": 62115320000,
+    "2019": 64711239000,
+    "2020": 77351897000,
+    "2021": 90107578000,
+    "2022": 108427183000,
+    "2023": 111458563000,
+    "2024": 132929339000,
+    "2025": 127227504000,
+    "2026": 144069532000
+   },
+   "names": {
+    "2000": [
+     "STATE UNIVERSITIES AND COLLEGES"
+    ],
+    "2002": [
+     "STATE UNIVERSITIES AND COLLEGES"
+    ],
+    "2003": [
+     "STATE UNIVERSITIES AND COLLEGES"
+    ],
+    "2005": [
+     "STATE UNIVERSITIES AND COLLEGES"
+    ],
+    "2007": [
+     "STATE UNIVERSITIES AND COLLEGES"
+    ],
+    "2008": [
+     "STATE UNIVERSITIES AND COLLEGES"
+    ],
+    "2009": [
+     "State Universities and Colleges"
+    ],
+    "2010": [
+     "State Universities and Colleges"
+    ],
+    "2011": [
+     "State Universities and Colleges"
+    ],
+    "2012": [
+     "State Universities and Colleges"
+    ],
+    "2013": [
+     "State Universities and Colleges"
+    ],
+    "2014": [
+     "STATE UNIVERSITIES AND COLLEGES"
+    ],
+    "2015": [
+     "State Universities and Colleges (SUCs)"
+    ],
+    "2016": [
+     "State Universities and Colleges (SUCs)"
+    ],
+    "2017": [
+     "State Universities and Colleges (SUCs)"
+    ],
+    "2018": [
+     "State Universities and Colleges (SUCs)"
+    ],
+    "2019": [
+     "STATE UNIVERSITIES AND COLLEGES"
+    ],
+    "2020": [
+     "State Universities and Colleges (SUCs)"
+    ],
+    "2021": [
+     "State Universities and Colleges (SUCs)"
+    ],
+    "2022": [
+     "State Universities and Colleges (SUCs)"
+    ],
+    "2023": [
+     "State Universities and Colleges (SUCs)"
+    ],
+    "2024": [
+     "State Universities and Colleges (SUCs)"
+    ],
+    "2025": [
+     "State Universities and Colleges (SUCs)"
+    ],
+    "2026": [
+     "State Universities and Colleges (SUCs)"
+    ]
+   }
+  },
+  "09": {
+   "id": "09",
+   "description": "Department of Energy (DOE)",
+   "years": {
+    "2000": 328733000,
+    "2001": null,
+    "2002": 503653000,
+    "2003": 419056000,
+    "2004": null,
+    "2005": 330738000,
+    "2006": null,
+    "2007": 350348000,
+    "2008": 443559000,
+    "2009": 591747000,
+    "2010": 665705000,
+    "2011": 930064000,
+    "2012": 1243621000,
+    "2013": 3254847000,
+    "2014": 3299376000,
+    "2015": 3469772000,
+    "2016": 795440000,
+    "2017": 1100786000,
+    "2018": 1263227000,
+    "2019": 1343444000,
+    "2020": 2336639000,
+    "2021": 2198072000,
+    "2022": 2190059000,
+    "2023": 2222544000,
+    "2024": 2615797000,
+    "2025": 3085204000,
+    "2026": 4434160000
+   },
+   "names": {
+    "2000": [
+     "DEPARTMENT OF ENERGY"
+    ],
+    "2002": [
+     "DEPARTMENT OF ENERGY"
+    ],
+    "2003": [
+     "DEPARTMENT OF ENERGY"
+    ],
+    "2005": [
+     "DEPARTMENT OF ENERGY"
+    ],
+    "2007": [
+     "DEPARTMENT OF ENERGY"
+    ],
+    "2008": [
+     "DEPARTMENT OF ENERGY"
+    ],
+    "2009": [
+     "Department of Energy"
+    ],
+    "2010": [
+     "Department of Energy"
+    ],
+    "2011": [
+     "Department of Energy"
+    ],
+    "2012": [
+     "Department of Energy"
+    ],
+    "2013": [
+     "Department of Energy"
+    ],
+    "2014": [
+     "DEPARTMENT OF ENERGY"
+    ],
+    "2015": [
+     "Department of Energy (DOE)"
+    ],
+    "2016": [
+     "Department of Energy (DOE)"
+    ],
+    "2017": [
+     "Department of Energy (DOE)"
+    ],
+    "2018": [
+     "Department of Energy (DOE)"
+    ],
+    "2019": [
+     "DEPARTMENT OF ENERGY"
+    ],
+    "2020": [
+     "Department of Energy (DOE)"
+    ],
+    "2021": [
+     "Department of Energy (DOE)"
+    ],
+    "2022": [
+     "Department of Energy (DOE)"
+    ],
+    "2023": [
+     "Department of Energy (DOE)"
+    ],
+    "2024": [
+     "Department of Energy (DOE)"
+    ],
+    "2025": [
+     "Department of Energy (DOE)"
+    ],
+    "2026": [
+     "Department of Energy (DOE)"
+    ]
+   }
+  }
+ },
+ "unmatched": {
+  "2000": [
+   {
+    "name": "DEBT SERVICE FUND - INTEREST PAYMENT",
+    "amount": 109314000000
+   },
+   {
+    "name": null,
+    "amount": 30263843000
+   },
+   {
+    "name": "AGRICULTURE AND FISHERIES MODERNIZATION PROGRAM",
+    "amount": 17340391000
+   },
+   {
+    "name": "SALARY ADJUSTMENT FUND",
+    "amount": 13200000000
+   },
+   {
+    "name": "BUDGETARY SUPPORT TO GOVERNMENT OPERATIONS",
+    "amount": 10191607000
+   },
+   {
+    "name": "AUTONOMOUS REGIONS",
+    "amount": 4833892000
+   },
+   {
+    "name": "PRIORITY DEVELOPMENT ASSISTANCE FUND",
+    "amount": 3330000000
+   },
+   {
+    "name": "MISCELLANEOUS PERSONNEL BENEFITS FUND",
+    "amount": 1463311000
+   },
+   {
+    "name": "DEPARTMENT OF AGRARIAN REFORM",
+    "amount": 1447261000
+   },
+   {
+    "name": "FOREIGN-ASSISTED PROJECTS SUPPORT FUND",
+    "amount": 1000000000
+   },
+   {
+    "name": "OFFICE OF THE SECRETARY",
+    "amount": 826137000
+   },
+   {
+    "name": "REGION VII - CENTRAL VISAYAS",
+    "amount": 402609000
+   },
+   {
+    "name": "ORGANIZATIONAL ADJUSTMENT FUND   1155",
+    "amount": 376151000
+   },
+   {
+    "name": "RPWEB SUPPORT FUND",
+    "amount": 50000000
+   }
+  ],
+  "2002": [
+   {
+    "name": "AGRICULTURE AND FISHERIES MODERNIZATION PROGRAM",
+    "amount": 19486567000
+   },
+   {
+    "name": null,
+    "amount": 15501935000
+   },
+   {
+    "name": "AGRARIAN REFORM FUND",
+    "amount": 5976443000
+   },
+   {
+    "name": "MISCELLANEOUS PERSONNEL BENEFITS FUND",
+    "amount": 5444378000
+   },
+   {
+    "name": "AUTONOMOUS REGIONS",
+    "amount": 5073285000
+   },
+   {
+    "name": "AFP  MODERNIZATION PROGRAM",
+    "amount": 5000000000
+   },
+   {
+    "name": "DEPARTMENT OF EDUCATION - SCHOOL BUILDING PROGRAM",
+    "amount": 2000000000
+   },
+   {
+    "name": "DEPARTMENT OF AGRARIAN REFORM",
+    "amount": 1599869000
+   },
+   {
+    "name": "CALAMITY FUND",
+    "amount": 800000000
+   },
+   {
+    "name": "CONTINGENT FUND",
+    "amount": 800000000
+   },
+   {
+    "name": "INTERNATIONAL COMMITMENTS FUND",
+    "amount": 776263000
+   },
+   {
+    "name": "REGION VII - CENTRAL VISAYAS",
+    "amount": 407367000
+   },
+   {
+    "name": "FOREIGN-ASSISTED PROJECTS SUPPORT FUND",
+    "amount": 200000000
+   },
+   {
+    "name": "GENERAL FUND ADJUSTMENTS",
+    "amount": 100000000
+   },
+   {
+    "name": "NATIONAL UNIFICATION FUND",
+    "amount": 97372000
+   },
+   {
+    "name": "ORGANIZATIONAL ADJUSTMENT FUND",
+    "amount": 50000000
+   },
+   {
+    "name": "AREA DEVELOPMENT ASSISTANCE FUND",
+    "amount": 36885000
+   }
+  ],
+  "2003": [
+   {
+    "name": "PENSION AND GRATUITY FUND",
+    "amount": 28639945000
+   },
+   {
+    "name": "AGRICULTURE AND FISHERIES MODERNIZATION PROGRAM",
+    "amount": 16300793000
+   },
+   {
+    "name": null,
+    "amount": 9672657000
+   },
+   {
+    "name": "PRIORITY DEVELOPMENT ASSISTANCE FUND",
+    "amount": 8327000000
+   },
+   {
+    "name": "AUTONOMOUS REGION",
+    "amount": 5023758000
+   },
+   {
+    "name": "AGRARIAN REFORM FUND",
+    "amount": 3419976000
+   },
+   {
+    "name": "MISCELLANEOUS PERSONNEL BENEFITS FUND",
+    "amount": 2500000000
+   },
+   {
+    "name": "DEPARTMENT OF EDUCATION - SCHOOL BUILDING PROGRAM",
+    "amount": 2000000000
+   },
+   {
+    "name": "DEPARTMENT OF AGRARIAN REFORM",
+    "amount": 1572580000
+   },
+   {
+    "name": "CONTINGENT FUND",
+    "amount": 800000000
+   },
+   {
+    "name": "INTERNATIONAL COMMITMENTS FUND",
+    "amount": 776263000
+   },
+   {
+    "name": "CALAMITY FUND",
+    "amount": 700000000
+   },
+   {
+    "name": "REGION VII - CENTRAL VISAYAS",
+    "amount": 415631000
+   },
+   {
+    "name": "MOTOR VEHICLES USER'S CHARGE FUND",
+    "amount": 182171000
+   },
+   {
+    "name": "NATIONAL UNIFICATION FUND",
+    "amount": 77372000
+   },
+   {
+    "name": "AREA DEVELOPMENT ASSISTANCE FUND",
+    "amount": 16349000
+   }
+  ],
+  "2005": [
+   {
+    "name": "PENSION AND GRATUITY FUND",
+    "amount": 34667211000
+   },
+   {
+    "name": "AGRICULTURE AND FISHERIES MODERNIZATION PROGRAM",
+    "amount": 10261068000
+   },
+   {
+    "name": "AUTONOMOUS REGION IN MUSLIM MINDANAO",
+    "amount": 6691223000
+   },
+   {
+    "name": null,
+    "amount": 6100000000
+   },
+   {
+    "name": "DEPARTMENT OF AGRARIAN REFORM",
+    "amount": 4881255000
+   },
+   {
+    "name": "MISCELLANEOUS PERSONNEL BENEFITS FUND",
+    "amount": 2360000000
+   },
+   {
+    "name": "INTERNATIONAL COMMITMENTS FUND",
+    "amount": 1800584000
+   },
+   {
+    "name": "DEPED - SCHOOL BUILDING PROGRAM",
+    "amount": 1000000000
+   },
+   {
+    "name": "E-GOVERNMENT FUND",
+    "amount": 1000000000
+   },
+   {
+    "name": "CONTINGENT FUND",
+    "amount": 800000000
+   },
+   {
+    "name": "REGION V - BICOL",
+    "amount": 784148000
+   },
+   {
+    "name": "CALAMITY FUND",
+    "amount": 700000000
+   },
+   {
+    "name": "NATIONAL UNIFICATION FUND",
+    "amount": 50000000
+   }
+  ],
+  "2007": [
+   {
+    "name": "PENSION AND GRATUITY FUND",
+    "amount": 48029199000
+   },
+   {
+    "name": "AGRICULTURE AND FISHERIES MODERNIZATION PROGRAM",
+    "amount": 19600358000
+   },
+   {
+    "name": "PRIORITY DEVELOPMENT ASSISTANCE FUND",
+    "amount": 11445645000
+   },
+   {
+    "name": "CALAMITY FUND",
+    "amount": 9000000000
+   },
+   {
+    "name": "AGRARIAN REFORM FUND",
+    "amount": 8656883000
+   },
+   {
+    "name": "AUTONOMOUS REGION",
+    "amount": 8644315000
+   },
+   {
+    "name": "MISCELLANEOUS PERSONNEL BENEFITS FUND",
+    "amount": 6888066000
+   },
+   {
+    "name": "AFP MODERNIZATION PROGRAM",
+    "amount": 5000000000
+   },
+   {
+    "name": "DEPARTMENT OF AGRARIAN REFORM",
+    "amount": 2108840000
+   },
+   {
+    "name": "INTERNATIONAL COMMITMENTS FUND",
+    "amount": 1908084000
+   },
+   {
+    "name": "DEPARTMENT OF EDUCATION - SCHOOL BUILDING PROGRAM",
+    "amount": 1760000000
+   },
+   {
+    "name": "E-GOVERNMENT FUND",
+    "amount": 1000000000
+   },
+   {
+    "name": "CONTINGENT FUND",
+    "amount": 800000000
+   },
+   {
+    "name": "NATIONAL UNIFICATION FUND",
+    "amount": 50000000
+   }
+  ],
+  "2008": [
+   {
+    "name": "DEBT-SERVICE - INTEREST PAYMENT",
+    "amount": 269847000000
+   },
+   {
+    "name": "PENSION AND GRATUITY FUND",
+    "amount": 59991491000
+   },
+   {
+    "name": "MISCELLANEOUS PERSONNEL BENEFITS FUND",
+    "amount": 41003698000
+   },
+   {
+    "name": "AGRICULTURE AND FISHERIES MODERNIZATION PROGRAM",
+    "amount": 23343840000
+   },
+   {
+    "name": "AUTONOMOUS REGION",
+    "amount": 8331452000
+   },
+   {
+    "name": "PRIORITY DEVELOPMENT ASSISTANCE FUND",
+    "amount": 7892500000
+   },
+   {
+    "name": "AFP MODERNIZATION PROGRAM",
+    "amount": 5000000000
+   },
+   {
+    "name": "DEPARTMENT OF AGRARIAN REFORM",
+    "amount": 2323717000
+   },
+   {
+    "name": "CALAMITY FUND",
+    "amount": 2000000000
+   },
+   {
+    "name": "DEPARTMENT OF EDUCATION - SCHOOL BUILDING PROGRAM",
+    "amount": 2000000000
+   },
+   {
+    "name": "INTERNATIONAL COMMITMENTS FUND",
+    "amount": 1908084000
+   },
+   {
+    "name": "E-GOVERNMENT FUND",
+    "amount": 1051000000
+   },
+   {
+    "name": "CONTINGENT FUND",
+    "amount": 800000000
+   },
+   {
+    "name": "NATIONAL UNIFICATION FUND",
+    "amount": 50000000
+   }
+  ],
+  "2009": [
+   {
+    "name": "Debt Service Fund-Interest Payment",
+    "amount": 252550000000
+   },
+   {
+    "name": "Pension and Gratuity Fund",
+    "amount": 71067806000
+   },
+   {
+    "name": "Agriculture and Fisheries Modernization Program",
+    "amount": 43773444000
+   },
+   {
+    "name": "Miscellaneous Personnel Benefits Fund",
+    "amount": 27530330000
+   },
+   {
+    "name": "Economic Stimulus Fund",
+    "amount": 10070000000
+   },
+   {
+    "name": "Priority Development Assistance Fund",
+    "amount": 9665027000
+   },
+   {
+    "name": "Autonomous Region in Muslim Mindanao",
+    "amount": 9448957000
+   },
+   {
+    "name": "Department of Agrarian Reform",
+    "amount": 7868521000
+   },
+   {
+    "name": "AFP  Modernization Program",
+    "amount": 5000000000
+   },
+   {
+    "name": "Calamity Fund",
+    "amount": 2000000000
+   },
+   {
+    "name": "DepEd - School Building Program",
+    "amount": 2000000000
+   },
+   {
+    "name": "International Commitments Fund",
+    "amount": 1595215000
+   },
+   {
+    "name": "E-Government Fund",
+    "amount": 1000000000
+   },
+   {
+    "name": "General Fund Adjustments",
+    "amount": 1000000000
+   },
+   {
+    "name": "Contingent Fund",
+    "amount": 800000000
+   },
+   {
+    "name": "National Unification Fund",
+    "amount": 50000000
+   }
+  ],
+  "2010": [
+   {
+    "name": "Debt Service Fund-Interest Payment",
+    "amount": 276212000000
+   },
+   {
+    "name": "Pension and Gratuity Fund",
+    "amount": 79964246000
+   },
+   {
+    "name": "Miscellaneous Personnel Benefits Fund",
+    "amount": 74167442000
+   },
+   {
+    "name": "Department of Agrarian Reform",
+    "amount": 20767776000
+   },
+   {
+    "name": "Priority Development Assistance Fund",
+    "amount": 10861211000
+   },
+   {
+    "name": "Autonomous Region in Muslim Mindanao",
+    "amount": 9285089000
+   },
+   {
+    "name": "AFP  Modernization Program",
+    "amount": 5000000000
+   },
+   {
+    "name": "Calamity Fund",
+    "amount": 2000000000
+   },
+   {
+    "name": "DepEd - School Building Program",
+    "amount": 2000000000
+   },
+   {
+    "name": "International Commitments Fund",
+    "amount": 1677215000
+   },
+   {
+    "name": "E-Government Fund",
+    "amount": 1000000000
+   },
+   {
+    "name": "General Fund Adjustments",
+    "amount": 1000000000
+   },
+   {
+    "name": "Contingent Fund",
+    "amount": 800000000
+   },
+   {
+    "name": "National Unification Fund",
+    "amount": 50000000
+   }
+  ],
+  "2011": [
+   {
+    "name": "Miscellaneous Personnel Benefits Fund",
+    "amount": 71700870000
+   },
+   {
+    "name": "Retirement Benefits Fund (Pension and Gratuity Fund)",
+    "amount": 35000000000
+   },
+   {
+    "name": "Priority Development Assistance Fund",
+    "amount": 24820000000
+   },
+   {
+    "name": "Department of Agrarian Reform",
+    "amount": 16365513000
+   },
+   {
+    "name": "Autonomous Region in Muslim Mindanao",
+    "amount": 11179638000
+   },
+   {
+    "name": "Calamity Fund",
+    "amount": 5000000000
+   },
+   {
+    "name": "International Commitments Fund",
+    "amount": 3174820000
+   },
+   {
+    "name": "E-Government Fund",
+    "amount": 1190000000
+   },
+   {
+    "name": "Contingent Fund",
+    "amount": 1000000000
+   },
+   {
+    "name": "DepEd - School Building Program",
+    "amount": 1000000000
+   }
+  ],
+  "2012": [
+   {
+    "name": "Miscellaneous Personnel Benefits Fund",
+    "amount": 109296738000
+   },
+   {
+    "name": "Pension and Gratuity Fund",
+    "amount": 34437891000
+   },
+   {
+    "name": "Priority Development Assistance Fund",
+    "amount": 24890000000
+   },
+   {
+    "name": "Department of Agrarian Reform",
+    "amount": 17903222000
+   },
+   {
+    "name": "Autonomous Region in Muslim Mindanao",
+    "amount": 11717707000
+   },
+   {
+    "name": "Calamity Fund",
+    "amount": 7500000000
+   },
+   {
+    "name": "International Commitments Fund",
+    "amount": 2683248000
+   },
+   {
+    "name": "Payapa at Masaganang Pamayanan Fund",
+    "amount": 1764300000
+   },
+   {
+    "name": "Contingent Fund",
+    "amount": 1000000000
+   },
+   {
+    "name": "Department of Education - School Building Program",
+    "amount": 1000000000
+   },
+   {
+    "name": "E-Government Fund",
+    "amount": 1000000000
+   }
+  ],
+  "2013": [
+   {
+    "name": "Pension and Gratuity Fund",
+    "amount": 98715143000
+   },
+   {
+    "name": "Miscellaneous Personnel Benefits Fund",
+    "amount": 69089206000
+   },
+   {
+    "name": "Priority Development Assistance Fund",
+    "amount": 24790000000
+   },
+   {
+    "name": "Department of Agrarian Reform",
+    "amount": 21038824000
+   },
+   {
+    "name": "Autonomous Region in Muslim Mindanao",
+    "amount": 13172022000
+   },
+   {
+    "name": "Calamity Fund",
+    "amount": 7500000000
+   },
+   {
+    "name": "International Commitments Fund",
+    "amount": 2636723000
+   },
+   {
+    "name": "Contingent Fund",
+    "amount": 1000000000
+   },
+   {
+    "name": "Department of Education - School Building Program",
+    "amount": 1000000000
+   },
+   {
+    "name": "E-Government Fund",
+    "amount": 1000000000
+   }
+  ],
+  "2014": [
+   {
+    "name": "PENSION AND GRATUITY FUND",
+    "amount": 120495952000
+   },
+   {
+    "name": "MISCELLANEOUS PERSONNEL BENEFITS FUND",
+    "amount": 53535086000
+   },
+   {
+    "name": "DEPARTMENT OF AGRARIAN REFORM",
+    "amount": 20002768000
+   },
+   {
+    "name": "REHABILITATION AND RECONSTRUCTION PROGRAM",
+    "amount": 20000000000
+   },
+   {
+    "name": "AUTONOMOUS REGION IN MUSLIM MINDANAO",
+    "amount": 19615029000
+   },
+   {
+    "name": "NATIONAL DISASTER RISK REDUCTION AND MANAGEMENT FUND",
+    "amount": 13000000000
+   },
+   {
+    "name": "INTERNATIONAL COMMITMENTS FUND",
+    "amount": 4815644000
+   },
+   {
+    "name": "E-GOVERNMENT FUND",
+    "amount": 2478900000
+   },
+   {
+    "name": "CONTINGENT FUND",
+    "amount": 1000000000
+   },
+   {
+    "name": "DEPARTMENT OF EDUCATION - SCHOOL BUILDING PROGRAM",
+    "amount": 1000000000
+   },
+   {
+    "name": "FEASIBILITY STUDIES FUND",
+    "amount": 400000000
+   }
+  ],
+  "2015": [
+   {
+    "name": "New General Appropriations",
+    "amount": 304085846000
+   },
+   {
+    "name": "Autonomous Region in Muslim Mindanao (ARMM)",
+    "amount": 24299773000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 10260106000
+   }
+  ],
+  "2016": [
+   {
+    "name": "Special Purpose Funds",
+    "amount": 247630549000
+   },
+   {
+    "name": "Autonomous Region in Muslim Mindanao (ARMM)",
+    "amount": 28492010000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 10132358000
+   }
+  ],
+  "2017": [
+   {
+    "name": "Special Purpose Funds",
+    "amount": 252303275000
+   },
+   {
+    "name": "Autonomous Region in Muslim Mindanao (ARMM)",
+    "amount": 32261846000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 9801491000
+   }
+  ],
+  "2018": [
+   {
+    "name": "New General Appropriations",
+    "amount": 309177177000
+   },
+   {
+    "name": "Autonomous Region in Muslim Mindanao (ARMM)",
+    "amount": 33056999000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 9533430000
+   }
+  ],
+  "2019": [
+   {
+    "name": "Pension and Gratuity Fund",
+    "amount": 117001503000
+   },
+   {
+    "name": "Miscellaneous Personnel Benefits Fund",
+    "amount": 35529267000
+   },
+   {
+    "name": "AUTONOMOUS REGION IN MUSLIM MINDANAO",
+    "amount": 31117016000
+   },
+   {
+    "name": "National Disaster Risk Reduction and Management Fund",
+    "amount": 20000000000
+   },
+   {
+    "name": "Contingent Fund",
+    "amount": 13000000000
+   },
+   {
+    "name": "DEPARTMENT OF AGRARIAN REFORM",
+    "amount": 7832478000
+   }
+  ],
+  "2020": [
+   {
+    "name": "New General Appropriations",
+    "amount": 267163415000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 9526342000
+   }
+  ],
+  "2021": [
+   {
+    "name": "New General Appropriations",
+    "amount": 287812994000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 8866462000
+   }
+  ],
+  "2022": [
+   {
+    "name": "New General Appropriations",
+    "amount": 291381090000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 10437884000
+   }
+  ],
+  "2023": [
+   {
+    "name": "New General Appropriations",
+    "amount": 324768827000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 11314651000
+   }
+  ],
+  "2024": [
+   {
+    "name": "New General Appropriations",
+    "amount": 309963695000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 8579486000
+   }
+  ],
+  "2025": [
+   {
+    "name": "New General Appropriations",
+    "amount": 390687073000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 11101149000
+   }
+  ],
+  "2026": [
+   {
+    "name": "New General Appropriations",
+    "amount": 437010706000
+   },
+   {
+    "name": "Department of Agrarian Reform (DAR)",
+    "amount": 18160655000
+   }
+  ]
+ }
+}

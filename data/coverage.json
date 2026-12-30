@@ -1,0 +1,193 @@
+{
+  "rows": [
+    {
+      "year": 2000,
+      "status": "partial_historical_coverage",
+      "rows": 1413,
+      "amount_pesos": 552399259000,
+      "notes": "Printed agency controls and reconciled program partitions; complete national coverage is not established. Automatic appropriations are incomplete. Historical published categories are retained: some new-appropriation tables include IRA or debt interest, unlike later years. These scopes are not a legal-authority crosswalk."
+    },
+    {
+      "year": 2001,
+      "status": "reenacted_no_new_gaa",
+      "rows": 0,
+      "amount_pesos": null,
+      "notes": "Empty facts do not mean zero budget or spending."
+    },
+    {
+      "year": 2002,
+      "status": "partial_historical_coverage",
+      "rows": 1218,
+      "amount_pesos": 758275751000,
+      "notes": "Printed agency controls and reconciled program partitions; complete national coverage is not established. Automatic appropriations are incomplete. Historical published categories are retained: some new-appropriation tables include IRA or debt interest, unlike later years. These scopes are not a legal-authority crosswalk."
+    },
+    {
+      "year": 2003,
+      "status": "partial_historical_coverage",
+      "rows": 1866,
+      "amount_pesos": 609373494000,
+      "notes": "Printed agency controls and reconciled program partitions; complete national coverage is not established. Automatic appropriations are incomplete. Historical published categories are retained: some new-appropriation tables include IRA or debt interest, unlike later years. These scopes are not a legal-authority crosswalk. First-preference and second-preference appropriations remain separate scopes. Do not sum them as interchangeable editions."
+    },
+    {
+      "year": 2004,
+      "status": "reenacted_no_new_gaa",
+      "rows": 0,
+      "amount_pesos": null,
+      "notes": "Empty facts do not mean zero budget or spending."
+    },
+    {
+      "year": 2005,
+      "status": "partial_historical_coverage",
+      "rows": 1016,
+      "amount_pesos": 598447548000,
+      "notes": "Printed agency controls and reconciled program partitions; complete national coverage is not established. Automatic appropriations are incomplete. Historical published categories are retained: some new-appropriation tables include IRA or debt interest, unlike later years. These scopes are not a legal-authority crosswalk."
+    },
+    {
+      "year": 2006,
+      "status": "reenacted_no_new_gaa",
+      "rows": 0,
+      "amount_pesos": null,
+      "notes": "Empty facts do not mean zero budget or spending."
+    },
+    {
+      "year": 2007,
+      "status": "partial_historical_coverage",
+      "rows": 359,
+      "amount_pesos": 1137164477000,
+      "notes": "Published new-appropriation summary plus explicitly printed automatic annex totals. Agency totals have no invented program or object dimensions. Annexes list IRA and, for 2007, interest; full automatic coverage is not established."
+    },
+    {
+      "year": 2008,
+      "status": "partial_historical_coverage",
+      "rows": 357,
+      "amount_pesos": 1276910060000,
+      "notes": "Published new-appropriation summary plus explicitly printed automatic annex totals. Agency totals have no invented program or object dimensions. Annexes list IRA and, for 2007, interest; full automatic coverage is not established."
+    },
+    {
+      "year": 2009,
+      "status": "published_source_baseline",
+      "rows": 33600,
+      "amount_pesos": 1490670194000,
+      "notes": "Legacy CSV source categories retained; published new appropriations in 2009–2010 include debt interest. Organizational codes have no modern crosswalk."
+    },
+    {
+      "year": 2010,
+      "status": "published_source_baseline",
+      "rows": 33540,
+      "amount_pesos": 1659513946000,
+      "notes": "Legacy CSV source categories retained; published new appropriations in 2009–2010 include debt interest. Organizational codes have no modern crosswalk."
+    },
+    {
+      "year": 2011,
+      "status": "published_source_baseline",
+      "rows": 33551,
+      "amount_pesos": 1711908492000,
+      "notes": "Legacy CSV source categories retained; published new appropriations in 2009–2010 include debt interest. Organizational codes have no modern crosswalk."
+    },
+    {
+      "year": 2012,
+      "status": "published_source_baseline",
+      "rows": 37235,
+      "amount_pesos": 1968821845000,
+      "notes": "Legacy CSV source categories retained; published new appropriations in 2009–2010 include debt interest. Organizational codes have no modern crosswalk."
+    },
+    {
+      "year": 2013,
+      "status": "published_source_baseline",
+      "rows": 39762,
+      "amount_pesos": 2123448371000,
+      "notes": "Legacy CSV source categories retained; published new appropriations in 2009–2010 include debt interest. Organizational codes have no modern crosswalk."
+    },
+    {
+      "year": 2014,
+      "status": "published_source_baseline",
+      "rows": 358,
+      "amount_pesos": 2404532259000,
+      "notes": "Published new-appropriation summary plus explicitly printed automatic annex totals. Agency totals have no invented program or object dimensions. Scanned summary transcription reconciles all department and agency partitions; retained review status is visible on each row."
+    },
+    {
+      "year": 2015,
+      "status": "published_source_baseline",
+      "rows": 376506,
+      "amount_pesos": 2729056081000,
+      "notes": "Consolidated CSV plus the separately published conditional Unprogrammed Fund total."
+    },
+    {
+      "year": 2016,
+      "status": "published_source_baseline",
+      "rows": 412821,
+      "amount_pesos": 3069300000000,
+      "notes": "Detailed new appropriations supplemented by printed ALGU, JLEC and BSGC-Others. Full automatic summary replaces incomplete automatic spreadsheet detail."
+    },
+    {
+      "year": 2017,
+      "status": "published_source_baseline",
+      "rows": 206927,
+      "amount_pesos": 3417500000000,
+      "notes": "DA, DepEd and DND use published agency summary partitions because spreadsheet totals differ. Full automatic summary replaces incomplete spreadsheet detail. Other departments retain object detail."
+    },
+    {
+      "year": 2018,
+      "status": "published_source_baseline",
+      "rows": 518333,
+      "amount_pesos": 3842340000000,
+      "notes": "Consolidated spreadsheet plus the separately published conditional Unprogrammed Fund total."
+    },
+    {
+      "year": 2019,
+      "status": "published_editions_differ",
+      "rows": 11393,
+      "amount_pesos": 3858784089000,
+      "notes": "Agency-object tables plus four missing special-fund controls and automatic summary. DPWH technical-edition total is PHP454,016,273,000 versus PHP549,390,514,000 in the Volume I summary. The release retains the technical amount and records this edition difference; it does not silently balance to the older summary."
+    },
+    {
+      "year": 2020,
+      "status": "published_source_baseline",
+      "rows": 542735,
+      "amount_pesos": 4099988785000,
+      "notes": "Exact existing-extract monetary row count and total preserved; scope is the existing published extract, not reinterpreted."
+    },
+    {
+      "year": 2021,
+      "status": "published_source_baseline",
+      "rows": 495136,
+      "amount_pesos": 4506000000000,
+      "notes": "Exact existing-extract monetary row count and total preserved; scope is the existing published extract, not reinterpreted."
+    },
+    {
+      "year": 2022,
+      "status": "published_source_baseline",
+      "rows": 525900,
+      "amount_pesos": 5023600000000,
+      "notes": "Exact existing-extract monetary row count and total preserved; scope is the existing published extract, not reinterpreted."
+    },
+    {
+      "year": 2023,
+      "status": "published_source_baseline",
+      "rows": 523577,
+      "amount_pesos": 5268000000000,
+      "notes": "Exact existing-extract monetary row count and total preserved; scope is the existing published extract, not reinterpreted."
+    },
+    {
+      "year": 2024,
+      "status": "published_source_baseline",
+      "rows": 532082,
+      "amount_pesos": 5767600000000,
+      "notes": "Exact existing-extract monetary row count and total preserved; scope is the existing published extract, not reinterpreted."
+    },
+    {
+      "year": 2025,
+      "status": "published_source_baseline",
+      "rows": 545875,
+      "amount_pesos": 6326324300000,
+      "notes": "Exact existing-extract monetary row count and total preserved; scope is the existing published extract, not reinterpreted."
+    },
+    {
+      "year": 2026,
+      "status": "published_source_baseline",
+      "rows": 556865,
+      "amount_pesos": 6793162000000,
+      "notes": "Exact existing-extract monetary row count and total preserved; scope is the existing published extract, not reinterpreted."
+    }
+  ]
+}

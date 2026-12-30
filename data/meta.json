@@ -1,0 +1,198 @@
+{
+  "detail_grain": "program_operunit_fund_expense_object",
+  "grain_scope_quality_counts": [
+    {
+      "grain": "agency_object",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "reconciled",
+      "source_rows": 11387
+    },
+    {
+      "grain": "agency_total",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "printed_control_pending_national_coverage_review",
+      "source_rows": 169
+    },
+    {
+      "grain": "agency_total",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "published_summary_visually_checked",
+      "source_rows": 7
+    },
+    {
+      "grain": "agency_total",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "vision_control_reconciled_pending_review",
+      "source_rows": 24
+    },
+    {
+      "grain": "agency_total",
+      "budget_scope": "current_new_appropriations_first_preference",
+      "quality_status": "printed_control_pending_national_coverage_review",
+      "source_rows": 26
+    },
+    {
+      "grain": "agency_total",
+      "budget_scope": "current_new_appropriations_second_preference",
+      "quality_status": "printed_control_pending_national_coverage_review",
+      "source_rows": 13
+    },
+    {
+      "grain": "agency_total",
+      "budget_scope": "published_new_appropriations",
+      "quality_status": "published_summary_reconciled",
+      "source_rows": 679
+    },
+    {
+      "grain": "agency_total",
+      "budget_scope": "published_new_appropriations",
+      "quality_status": "vision_control_reconciled_pending_review",
+      "source_rows": 342
+    },
+    {
+      "grain": "department_total",
+      "budget_scope": "published_new_appropriations",
+      "quality_status": "published_summary_reconciled",
+      "source_rows": 32
+    },
+    {
+      "grain": "department_total",
+      "budget_scope": "published_new_appropriations",
+      "quality_status": "vision_control_reconciled_pending_review",
+      "source_rows": 14
+    },
+    {
+      "grain": "department_total",
+      "budget_scope": "unprogrammed_appropriations",
+      "quality_status": "published_summary_reconciled",
+      "source_rows": 2
+    },
+    {
+      "grain": "department_total",
+      "budget_scope": "unprogrammed_appropriations",
+      "quality_status": "vision_control_reconciled_pending_review",
+      "source_rows": 1
+    },
+    {
+      "grain": "fund_total",
+      "budget_scope": "automatic_appropriations",
+      "quality_status": "published_summary_visually_checked",
+      "source_rows": 8
+    },
+    {
+      "grain": "fund_total",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "printed_control_pending_national_coverage_review",
+      "source_rows": 19
+    },
+    {
+      "grain": "fund_total",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "published_summary_visually_checked",
+      "source_rows": 4
+    },
+    {
+      "grain": "fund_total",
+      "budget_scope": "current_new_appropriations_first_preference",
+      "quality_status": "printed_control_pending_national_coverage_review",
+      "source_rows": 5
+    },
+    {
+      "grain": "fund_total",
+      "budget_scope": "unprogrammed_appropriations",
+      "quality_status": "printed_control_pending_national_coverage_review",
+      "source_rows": 3
+    },
+    {
+      "grain": "fund_total",
+      "budget_scope": "unprogrammed_appropriations",
+      "quality_status": "published_native_control_reconciled",
+      "source_rows": 1
+    },
+    {
+      "grain": "fund_total",
+      "budget_scope": "unprogrammed_appropriations",
+      "quality_status": "published_summary_visually_checked",
+      "source_rows": 3
+    },
+    {
+      "grain": "program_area_expense",
+      "budget_scope": "automatic_appropriations",
+      "quality_status": "source_normalized_pending_pdf_reconciliation",
+      "source_rows": 46308
+    },
+    {
+      "grain": "program_area_expense",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "source_normalized_pending_pdf_reconciliation",
+      "source_rows": 131319
+    },
+    {
+      "grain": "program_area_expense",
+      "budget_scope": "unprogrammed_appropriations",
+      "quality_status": "source_normalized_pending_pdf_reconciliation",
+      "source_rows": 61
+    },
+    {
+      "grain": "program_operunit_fund_expense_object",
+      "budget_scope": "automatic_appropriations",
+      "quality_status": "source_normalized_pending_pdf_reconciliation",
+      "source_rows": 35702
+    },
+    {
+      "grain": "program_operunit_fund_expense_object",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "published_amt_preserved_component_mismatch",
+      "source_rows": 1
+    },
+    {
+      "grain": "program_operunit_fund_expense_object",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "source_normalized_pending_pdf_reconciliation",
+      "source_rows": 1478834
+    },
+    {
+      "grain": "program_operunit_fund_expense_object",
+      "budget_scope": "existing_gaa_extract_scope",
+      "quality_status": "reconciled_to_existing_extract",
+      "source_rows": 3722170
+    },
+    {
+      "grain": "program_operunit_fund_expense_object",
+      "budget_scope": "unprogrammed_appropriations",
+      "quality_status": "source_normalized_pending_pdf_reconciliation",
+      "source_rows": 14
+    },
+    {
+      "grain": "program_total",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "reconciled",
+      "source_rows": 3418
+    },
+    {
+      "grain": "program_total",
+      "budget_scope": "current_new_appropriations_first_preference",
+      "quality_status": "reconciled",
+      "source_rows": 1101
+    },
+    {
+      "grain": "program_total",
+      "budget_scope": "current_new_appropriations_second_preference",
+      "quality_status": "reconciled",
+      "source_rows": 703
+    },
+    {
+      "grain": "purpose_total",
+      "budget_scope": "current_new_appropriations",
+      "quality_status": "reconciled",
+      "source_rows": 38
+    },
+    {
+      "grain": "purpose_total",
+      "budget_scope": "current_new_appropriations_first_preference",
+      "quality_status": "reconciled",
+      "source_rows": 17
+    }
+  ],
+  "warning": "Grains overlap. Never add totals across grains. Scope/status groups are separate."
+}
