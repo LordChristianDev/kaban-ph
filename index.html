@@ -3,109 +3,140 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f3f0e8">
-  <title>KabanPH — SUC & Agency Budget Glance</title>
-  <meta name="description" content="A transparent, source-aware view of Philippine GAA appropriations, departments, agencies and state universities.">
+  <meta name="theme-color" content="#F8F9FA">
+  <title>KabanPH — Philippine Fiscal Research Observatory</title>
+  <meta name="description" content="A source-aware research interface for Philippine General Appropriations Act budget records, institutions, and expense classifications.">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
-  <header class="masthead">
-    <a class="wordmark" href="#top" aria-label="KabanPH home">Kaban<span>PH</span><i>.</i></a>
-    <div class="mast-meta"><span>PUBLIC FINANCE / PHILIPPINES</span><span>DATA DESK · 2000—2026</span></div>
-  </header>
+<header class="topbar" id="top">
+  <a class="brand" href="#top">KabanPH</a>
+  <span class="dataset-badge">GAA FY2000–FY2026</span>
+  <nav aria-label="Primary navigation">
+    <a href="#summary">Summary</a><a href="#institutions">Institutions</a><a href="#methodology">Methodology</a><a href="#audit-notes">Audit Notes</a>
+  </nav>
+</header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="eyebrow"><span class="eyebrow-line"></span> THE BUDGET LEDGER</div>
-      <div class="hero-grid">
-        <div>
-          <h1>Follow the<br><em>public peso.</em></h1>
-          <p class="lede">Explore how the national budget is appropriated — from the big picture to the institutions and expense classifications behind the numbers.</p>
-          <a class="hero-cta" href="#workbench">Explore institution budgets <span aria-hidden="true">↓</span></a>
-        </div>
-        <aside class="hero-note">
-          <span class="note-index">01 / READING THE DATA</span>
-          <p>Appropriations are not expenditures. Different data grains overlap; each view is locked to one grain to prevent double-counting.</p>
-          <a href="#methodology">Read the methodology <span>↗</span></a>
-        </aside>
+<main>
+  <section class="hero" id="summary">
+    <div class="hero-copy">
+      <div class="eyebrow">PHILIPPINE FISCAL RESEARCH OBSERVATORY <span>·</span> DATA SERIES 2000–2026</div>
+      <h1>General Appropriations Act<br><span>Research Archive</span></h1>
+      <p class="scope-line">A structured research interface for Philippine national appropriations, departments, institutions, and expense-object records. KabanPH organizes public fiscal information while preserving source grain, reporting scope, and documented coverage limits.</p>
+      <div class="public-data-statement">
+        All figures presented here come from BetterGov.ph and publicly accessible Philippine government records. KabanPH does not originate the underlying budget data; it organizes and renders those records in a cleaner, easier-to-read interface. Source scope and verification limitations remain visible so that figures can be interpreted in context.
       </div>
-      <div class="spotlight" aria-label="Selected FY2026 institution figures from the scoped GAA extract">
-        <div class="spotlight-intro"><span class="mini-label">FY2026 SPOTLIGHT</span><strong>Selected institutions</strong><small>Existing GAA extract scope · not full all-scope totals</small></div>
-        <div class="spotlight-item"><span>UP System</span><strong>₱30.992B</strong><small>University system</small></div>
-        <div class="spotlight-item"><span>Mindanao State University</span><strong>₱6.621B</strong><small>State university</small></div>
-        <div class="spotlight-item"><span>Polytechnic University of the Philippines</span><strong>₱3.933B</strong><small>State university</small></div>
+      <div class="hero-meta"><span>PUBLICATION TYPE <b>STATIC DATA INTERFACE</b></span><span>REFERENCE YEAR <b>FY2026</b></span><span>UNIT <b>PHILIPPINE PESO (₱)</b></span></div>
+      <div class="hero-actions">
+        <a class="primary-action" href="#institutions" role="button">Open institution lookup <span class="action-arrow" aria-hidden="true">→</span></a>
+        <span class="hero-action-note">SEARCH · FILTER · INSPECT SOURCE STATUS</span>
       </div>
-      <div class="hero-rule"><span>DATA-FIRST · NO ESTIMATES</span><span>STATIC PUBLICATION</span></div>
-    </section>
+    </div>
+    <aside class="telemetry" aria-label="FY2026 selected institution reference observations">
+      <div class="telemetry-head"><span>FY2026 REFERENCE OBSERVATIONS</span><span class="state-dot">SOURCE-BOUND</span></div>
+      <div class="telemetry-note">Existing GAA extract scope · not full all-scope totals</div>
+      <div class="kpi-grid">
+        <div class="kpi kpi-reference"><span>DEPARTMENT OF EDUCATION</span><strong>See source series</strong><small>Department-level observation; consult the national / department series.</small></div>
+        <div class="kpi kpi-reference"><span>STATE UNIVERSITIES &amp; COLLEGES</span><strong>See institution register</strong><small>Institution-level records; no unsupported combined SUC total.</small></div>
+        <div class="kpi"><span>UP SYSTEM</span><strong>₱30.992B</strong><small>₱30,991,583,000 · University system</small></div>
+        <div class="kpi"><span>MINDANAO STATE UNIVERSITY</span><strong>₱6.621B</strong><small>₱6,620,833,000 · State university</small></div>
+        <div class="kpi"><span>POLYTECHNIC UNIVERSITY OF THE PHILIPPINES</span><strong>₱3.933B</strong><small>₱3,932,853,000 · State university</small></div>
+      </div>
+      <div class="telemetry-foot"><span>ACTIVE GRAIN</span><code>program_operunit_fund_expense_object</code></div>
+      <div class="telemetry-foot"><span>DEFAULT SCOPE</span><code>existing_gaa_extract_scope</code></div>
+      <div class="telemetry-foot dataset-status-row"><span>DATASET STATUS</span><strong id="dataset-status" class="dataset-status">CHECKING SOURCE FILES</strong></div>
+    </aside>
+  </section>
 
-    <section class="section national-section">
-      <div class="section-heading"><div><span class="kicker">01 — NATIONAL SERIES</span><h2>Appropriations, over time</h2></div><p>National and department series are sourced separately from <code>series.json</code>. Missing years remain missing; they are never filled with zero.</p></div>
-      <div id="national-status" class="status-line" role="status">Loading national series…</div>
-      <div class="chart-panel">
-        <div class="chart-top"><div><span class="mini-label">NATIONAL TOTAL</span><h3 id="national-latest">—</h3></div><div class="chart-legend"><span class="legend-dot"></span> Reported total</div></div>
-        <div id="national-chart" class="bar-chart" aria-label="National appropriations by fiscal year"></div>
-        <div id="national-note" class="chart-foot">Values appear only when supported by the source series.</div>
-      </div>
-    </section>
+  <section class="section" aria-labelledby="national-title">
+    <div class="section-head"><div><div class="section-id">01 / NATIONAL SERIES</div><h2 id="national-title">National appropriations</h2></div><p>National and department series are loaded independently from <code>series.json</code>. Missing and null years remain unreported; they are not converted to zero.</p></div>
+    <div class="summary-panel">
+      <div class="summary-metric"><span>LATEST REPORTED NATIONAL TOTAL</span><strong id="national-latest">—</strong><small id="national-status" role="status">Loading national series…</small></div>
+      <div id="national-chart" class="horizontal-chart" aria-label="National appropriations by fiscal year"></div>
+      <div id="national-note" class="panel-note">Values are displayed only when supported by the source series.</div>
+    </div>
+  </section>
 
-    <section class="section agency-section" id="workbench">
-      <div class="section-heading"><div><span class="kicker">02 — AGENCY & SUC LEDGER</span><h2>Explore institutions</h2></div><p>Agency totals below are derived only from one selected grain. They are not added to department totals or to other grain totals.</p></div>
-      <div class="controls">
-        <label>Fiscal year<select id="year-select"><option value="2026">FY2026</option></select></label>
-        <label>Department<select id="department-select"><option value="">All departments</option></select></label>
-        <label>Search<input id="agency-search" type="search" placeholder="Find an agency or SUC"></label>
-      </div>
-      <div class="scope-strip">
-        <div><span class="mini-label">LOCKED GRAIN</span><strong id="grain-label">program_operunit_fund_expense_object</strong></div>
-        <div><span class="mini-label">BUDGET SCOPE</span><strong id="scope-label">—</strong></div>
-        <div><span class="mini-label">RECONCILIATION</span><strong id="quality-label">—</strong></div>
-      </div>
-      <div class="results-bar"><span id="agency-count" aria-live="polite">Showing 0 of 0</span><span>Sorted by amount · highest first</span></div>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>AGENCY / INSTITUTION</th><th>DEPARTMENT</th><th class="num">AMOUNT (PHP)</th><th>DATA STATUS</th></tr></thead>
-          <tbody id="agency-rows"><tr><td colspan="4" class="empty">Loading agency records…</td></tr></tbody>
-        </table>
-      </div>
-      <div class="pagination"><button id="load-more" type="button" class="load-more" hidden>Load more institutions <span aria-hidden="true">↓</span></button></div>
-      <div id="agency-status" class="status-line" role="status"></div>
-      <div class="table-foot">Amounts are grouped from records of the selected grain only. Scope and reconciliation labels are retained from the source.</div>
-    </section>
+  <section class="section" id="institutions" aria-labelledby="institutions-title">
+    <div class="section-head"><div><div class="section-id">02 / INSTITUTION REGISTER</div><h2 id="institutions-title">Agency &amp; SUC appropriations</h2></div><p>Institution totals are grouped from one selected detailed grain only. They are not added to national or department totals, or to other grains.</p></div>
+    <div class="filter-panel">
+      <label>Fiscal year<select id="year-select"><option value="2026">FY2026</option></select></label>
+      <label>Department<select id="department-select"><option value="">All departments</option></select></label>
+      <label class="search-field">Institution search<input id="agency-search" type="search" placeholder="Search institution or department"></label>
+    </div>
+    <div class="provenance-strip">
+      <div><span>LOCKED GRAIN</span><code id="grain-label">program_operunit_fund_expense_object</code></div>
+      <div><span>BUDGET SCOPE</span><strong id="scope-label">—</strong></div>
+      <div><span>RECONCILIATION STATUS</span><strong id="quality-label">—</strong></div>
+    </div>
+    <div class="table-toolbar"><span id="agency-count" aria-live="polite">Showing 0 of 0</span><span>ORDER: AMOUNT · DESCENDING</span></div>
+    <div class="table-frame">
+      <table>
+        <thead><tr><th>INSTITUTION / AGENCY</th><th>DEPARTMENT</th><th class="num">APPROPRIATION (₱)</th><th>VERIFICATION STATUS</th></tr></thead>
+        <tbody id="agency-rows"><tr><td colspan="4" class="empty">Loading institution records…</td></tr></tbody>
+      </table>
+    </div>
+    <div class="pagination"><button id="load-more" class="load-more" type="button" hidden>Load more records</button></div>
+    <div id="agency-status" class="status-line" role="status"></div>
+    <p class="footnote">Amounts retain the source budget scope and quality status. “Matched to prior extract” describes the supplied source status; it is not an independent PDF audit.</p>
+  </section>
 
-    <section class="section expense-section">
-      <div class="section-heading"><div><span class="kicker">03 — EXPENSE COMPOSITION</span><h2>What the ledger classifies</h2></div><p>Expense-class totals use the same single-grain and scope filters as the agency ledger. This is a classification of appropriations, not actual spending.</p></div>
-      <div id="expense-chart" class="expense-list"><div class="empty">Waiting for data…</div></div>
-      <div class="results-bar section-results"><span id="expense-count">Showing 0 of 0</span><span>Expense classifications</span></div>
-      <div class="pagination"><button id="expense-load-more" type="button" class="load-more" hidden>Load more expense classifications ↓</button></div>
-      <div id="expense-status" class="status-line" role="status"></div>
-    </section>
+  <section class="section" aria-labelledby="expense-title">
+    <div class="section-head"><div><div class="section-id">03 / EXPENDITURE CLASSIFICATION</div><h2 id="expense-title">Expense composition</h2></div><p>Expense-object classifications use the same selected grain, scope, year, and reconciliation filter as the institution register. These are appropriations, not actual spending.</p></div>
+    <div id="expense-chart" class="expense-chart"><div class="empty">Waiting for expense data…</div></div>
+    <div class="table-toolbar"><span id="expense-count">Showing 0 of 0</span><span>EXPENSE CLASSIFICATIONS</span></div>
+    <div class="pagination"><button id="expense-load-more" class="load-more" type="button" hidden>Load more classifications</button></div>
+    <div id="expense-status" class="status-line" role="status"></div>
+  </section>
 
-    <section class="section coverage-section">
-      <div class="section-heading"><div><span class="kicker">04 — COVERAGE & LIMITS</span><h2>What is — and isn't — in the record</h2></div><p>Coverage notes are part of the data, not footnotes to be hidden.</p></div>
-      <div id="coverage-grid" class="coverage-grid"><div class="empty">Loading coverage notes…</div></div>
-      <div class="results-bar section-results"><span id="coverage-count">Showing 0 of 0</span><span>Coverage records</span></div>
-      <div class="pagination"><button id="coverage-load-more" type="button" class="load-more" hidden>Load more coverage records ↓</button></div>
-    </section>
+  <section class="section" aria-labelledby="coverage-title">
+    <div class="section-head"><div><div class="section-id">04 / DATA COVERAGE</div><h2 id="coverage-title">Coverage &amp; limits</h2></div><p>Coverage records document the presence, scope, and review limitations of the underlying fiscal dataset.</p></div>
+    <div id="coverage-grid" class="coverage-list"><div class="empty">Loading coverage records…</div></div>
+    <div class="table-toolbar"><span id="coverage-count">Showing 0 of 0</span><span>COVERAGE RECORDS</span></div>
+    <div class="pagination"><button id="coverage-load-more" class="load-more" type="button" hidden>Load more coverage records</button></div>
+  </section>
 
-    <section class="method-section" id="methodology">
-      <div class="method-title"><span class="kicker">05 — METHODOLOGY</span><h2>Read the<br><em>fine print.</em></h2></div>
-      <div class="method-copy">
-        <h3>One grain at a time.</h3>
-        <p>The source contains overlapping grains: department totals, agency totals, program totals and detailed program / operating-unit / fund / expense / object rows. These are alternate levels of detail, not additive layers. KabanPH selects exactly one grain for each agency or expense view.</p>
-        <h3>Scope is not completeness.</h3>
-        <p>The <code>existing_gaa_extract_scope</code> label describes the source extract's scope. It does not imply that every amount has been independently reconciled to a published PDF. Reconciliation status is shown as supplied by the source.</p>
-        <h3>Appropriations are not spending.</h3>
-        <p>GAA appropriations describe authorized budget amounts. They should not be read as obligations, disbursements or actual expenditures. Null, unavailable and reenacted-year values are not converted to zero.</p>
-        <div class="method-callout">No fallback numbers. If a required data file is missing or malformed, the affected view displays an explicit error state.</div>
-      </div>
-    </section>
-  </main>
+  <section class="section methodology" id="methodology" aria-labelledby="method-title">
+    <div class="section-head"><div><div class="section-id">05 / RESEARCH METHOD</div><h2 id="method-title">Methodology &amp; data lineage</h2></div><p>Interpretation rules and transformation boundaries for this static research interface.</p></div>
+    <div class="method-grid">
+      <article><span class="method-no">M-01</span><h3>Source lineage</h3><p>Source materials are drawn from BetterGov.ph and Department of Budget and Management (DBM) publications and datasets. National and department series are supplied separately through <code>series.json</code>; detailed institution and expense records are derived from <code>gaa-2000-2026.parquet</code>.</p></article>
+      <article><span class="method-no">M-02</span><h3>Transformation pipeline</h3><p>Python and DuckDB are used to slice and aggregate the source Parquet data into static JSON files for browser delivery. The browser does not query a database or perform server-side processing.</p></article>
+      <article><span class="method-no">M-03</span><h3>Grain locking</h3><p>Department totals, agency totals, program totals, and detailed program / operating-unit / fund / expense / object rows are overlapping representations. They are alternate grains, not additive layers. KabanPH keeps the national series separate and locks institution and expense views to one grain.</p></article>
+      <article><span class="method-no">M-04</span><h3>Appropriations are not expenditures</h3><p>GAA appropriations represent authorized budget amounts. They should not be interpreted as obligations, disbursements, or actual expenditures. Null, unavailable, and reenacted-year values are not converted to zero.</p></article>
+    </div>
+  </section>
 
-  <footer>
-    <div class="footer-brand">KabanPH<span>.</span></div>
-    <div class="footer-credit">Developed by "Lord Christian Carl H. Regacho" <br>Contact: lordchristian.regacho@gmail.com<br><a href="https://www.linkedin.com/in/lordchristian-regacho/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
-    <div class="footer-end">PUBLIC DATA<br>PRIVATE CURIOSITY.</div>
-  </footer>
+  <section class="section audit-section" id="audit-notes" aria-labelledby="audit-title">
+    <div class="section-head"><div><div class="section-id">06 / AUDIT NOTES</div><h2 id="audit-title">Status dictionary &amp; limitations</h2></div><p>Plain-English labels are used in tables. Expand each record to inspect the exact source code.</p></div>
+    <div class="audit-dictionary">
+      <details><summary>Matched to prior extract</summary><code>reconciled_to_existing_extract</code><p>Indicates alignment to the existing extract, not independent reconciliation to an original published PDF.</p></details>
+      <details><summary>Normalized, awaiting PDF check</summary><code>source_normalized_pending_pdf_reconciliation</code></details>
+      <details><summary>OCR-checked, pending review</summary><code>vision_control_reconciled_pending_review</code></details>
+      <details><summary>Scoped GAA extract</summary><code>existing_gaa_extract_scope</code><p>This scope is not a complete all-scope total. The scope label and quality status describe different dimensions.</p></details>
+    </div>
+    <div class="method-callout">DATA INTEGRITY RULE — No fallback values are generated. If a required <code>data/*.json</code> file is missing or malformed, the affected view displays an explicit unavailable state.</div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand">KabanPH <span>·</span> Fiscal Research Observatory</div>
+  <div class="footer-main">
+    <div class="developer-credit">Developed by <strong>Lord Christian Carl H. Regacho</strong></div>
+    <p class="data-disclaimer"><strong>Data Source &amp; Disclaimer:</strong> All datasets originate from BetterGov.ph and publicly accessible Philippine government information. This site does not alter the underlying data or claim ownership of it; KabanPH only makes the information easier to read, organize, and explore.</p>
+    <div class="contact-links" aria-label="Developer contact links">
+      <a href="https://www.linkedin.com/in/lordchristian-regacho/" target="_blank" rel="noopener noreferrer" aria-label="Contact the developer on LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 24 24" role="img" aria-label="LinkedIn icon" xmlns="http://www.w3.org/2000/svg"><title>LinkedIn</title><path d="M5.2 8.7H2.1V22h3.1V8.7ZM3.65 2A1.8 1.8 0 1 0 3.7 5.6 1.8 1.8 0 0 0 3.65 2ZM22 13.9c0-4-2.1-5.9-4.9-5.9a4.2 4.2 0 0 0-3.8 2.1V8.7h-3V22h3.1v-6.6c0-1.7.3-3.4 2.5-3.4s2.2 2 2.2 3.5V22H21v-7.4c0-.2 0-.5 0-.7Z"/></svg>
+      </a>
+      <a href="mailto:lordchristian.regacho@gmail.com" aria-label="Email Lord Christian Carl H. Regacho at lordchristian.regacho@gmail.com" title="Email: lordchristian.regacho@gmail.com">
+        <svg viewBox="0 0 24 24" role="img" aria-label="Email icon" xmlns="http://www.w3.org/2000/svg"><title>Email</title><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm9 8.1L20.2 7H3.8l8.2 6.1Zm0 2.5L3 8.1V17h18V8.1l-9 7.5Z"/></svg>
+      </a>
+      <a href="https://x.com/LChristianDev" target="_blank" rel="noopener noreferrer" aria-label="Follow the developer on X" title="X (Twitter)">
+        <svg viewBox="0 0 24 24" role="img" aria-label="X icon" xmlns="http://www.w3.org/2000/svg"><title>X (Twitter)</title><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.5l7.3-8.4L1.8 2h6.5l4.4 6.9L18.9 2Zm-1.1 17.8h1.7L7.3 4.1H5.5l12.3 15.7Z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer-meta">STATIC PUBLICATION<br>GAA FY2000–FY2026</div>
+</footer>
 </body>
 </html>
